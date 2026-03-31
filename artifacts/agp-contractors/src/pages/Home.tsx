@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Hammer, ShieldCheck, Wrench, Sun, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Hammer, ShieldCheck, Wrench, Sun, CheckCircle2, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
@@ -296,7 +296,7 @@ export function Home() {
   );
 }
 
-function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: any, title: string, desc: string, link: string, delay: number }) {
+function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: LucideIcon, title: string, desc: string, link: string, delay: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}

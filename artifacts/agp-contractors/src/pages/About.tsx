@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Layout } from "@/components/layout/Layout";
-import { Shield, Target, Users, HeartHandshake } from "lucide-react";
+import { Shield, Target, Users, HeartHandshake, type LucideIcon } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
@@ -124,7 +124,7 @@ export function About() {
   );
 }
 
-function ValueCard({ icon: Icon, title, desc }: { icon: any, title: string, desc: string }) {
+function ValueCard({ icon: Icon, title, desc }: { icon: LucideIcon, title: string, desc: string }) {
   return (
     <Card className="border-none shadow-sm hover:shadow-md transition-shadow bg-white text-center h-full">
       <CardContent className="p-8">
