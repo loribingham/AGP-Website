@@ -36,9 +36,9 @@ export function Home() {
             transition={{ duration: 0.8 }}
             className="max-w-4xl"
           >
-            <span className="inline-block py-1.5 px-4 rounded-full bg-primary text-white font-bold text-sm tracking-wider uppercase mb-6 shadow-lg border border-primary/50 backdrop-blur-sm">
+            <p className="text-sm font-bold tracking-widest uppercase text-primary mb-6">
               AGP Contractors
-            </span>
+            </p>
             <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight drop-shadow-lg">
               Your Exterior <span className="text-primary">Solutions</span> Partner
             </h1>
@@ -51,7 +51,7 @@ export function Home() {
                   Request a Bid <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="h-14 px-8 text-lg w-full sm:w-auto border-white text-foreground hover:bg-white/10 hover:text-white font-bold bg-white/5 backdrop-blur-sm">
+              <Button asChild variant="outline" size="lg" className="h-14 px-8 text-lg w-full sm:w-auto border-white text-white hover:bg-white/10 font-bold bg-white/5 backdrop-blur-sm">
                 <Link href="/portfolio" data-testid="button-hero-cta-2">
                   View Past Projects
                 </Link>
