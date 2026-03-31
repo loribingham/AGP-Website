@@ -26,8 +26,16 @@ export function Contact() {
     const formData = new FormData(form);
 
     try {
-      // NOTE: Replace YOUR_FORMSPREE_ID with actual Formspree ID
-      const response = await fetch("https://formspree.io/f/YOUR_FORMSPREE_ID", {
+      // Set VITE_FORMSPREE_ID in your environment or .env file to your Formspree form ID.
+      // Sign up free at https://formspree.io, create a form, and copy the ID (e.g. xwkgabcd).
+      const formspreeId = import.meta.env.VITE_FORMSPREE_ID as string | undefined;
+      if (!formspreeId) {
+        console.warn("VITE_FORMSPREE_ID is not set. Contact form submissions will not be delivered. See MIGRATION.md for setup instructions.");
+      }
+      const endpoint = formspreeId
+        ? `https://formspree.io/f/${formspreeId}`
+        : "https://formspree.io/f/YOUR_FORMSPREE_ID";
+      const response = await fetch(endpoint, {
         method: "POST",
         body: formData,
         headers: {

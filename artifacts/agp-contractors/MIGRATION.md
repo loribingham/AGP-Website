@@ -12,13 +12,18 @@ The output lands in `artifacts/agp-contractors/dist/public/`. Upload the **conte
 
 ## Before You Go Live
 
-1. **Update the Formspree endpoint** — the contact form submits to Formspree. You must:
+1. **Configure Formspree for the contact form** — the contact form submits to Formspree. You must:
    - Create a free account at https://formspree.io
    - Create a new form and copy your form ID (looks like `xwkgabcd`)
-   - Open `artifacts/agp-contractors/src/pages/contact.tsx`
-   - Replace `YOUR_FORMSPREE_ID` with your actual form ID
-   - Set "Reply-to" in Formspree to `agp@agpcontractors.com` so submissions land in your inbox
+   - Create a file `artifacts/agp-contractors/.env` with this content:
+     ```
+     VITE_FORMSPREE_ID=xwkgabcd
+     ```
+     Replace `xwkgabcd` with your actual Formspree form ID.
+   - On GoDaddy or Netlify, set `VITE_FORMSPREE_ID` as a build environment variable in your hosting dashboard
+   - Set the "Reply-to" email in Formspree to `agp@agpcontractors.com` so submissions land in your inbox
    - Formspree free tier allows 50 submissions/month; paid plans start at $10/mo for more
+   - If `VITE_FORMSPREE_ID` is not set at build time, the contact form will not deliver submissions
 
 2. **Domain setup** — point your GoDaddy domain to the folder/hosting plan where you uploaded the files.
 
