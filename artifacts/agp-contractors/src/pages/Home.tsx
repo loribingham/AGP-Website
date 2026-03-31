@@ -220,16 +220,16 @@ function ExpertiseCard({ image, title, desc, link, delay }: { image: string, tit
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay }}
     >
-      <Card className="h-full border-border/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-white/50 backdrop-blur-sm group">
-        <CardContent className="p-8">
-          <div className="w-16 h-16 mb-6">
-            <img src={image} alt={title} className="w-full h-full object-contain" />
-          </div>
-          <h3 className="text-2xl font-bold text-[#253252] mb-3">{title}</h3>
-          <p className="text-muted-foreground mb-6 line-clamp-3 leading-relaxed">
+      <Card className="h-full border-border/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-white overflow-hidden group">
+        <div className="aspect-[4/3] overflow-hidden">
+          <img src={image} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </div>
+        <CardContent className="p-6">
+          <h3 className="text-xl font-bold text-[#253252] mb-2">{title}</h3>
+          <p className="text-muted-foreground mb-4 line-clamp-2 leading-relaxed text-sm">
             {desc}
           </p>
-          <Link href={link} className="inline-flex items-center text-primary font-bold hover:text-[#253252] transition-colors group/link">
+          <Link href={link} className="inline-flex items-center text-primary font-bold hover:text-[#253252] transition-colors group/link text-sm">
             Learn more <ArrowRight className="w-4 h-4 ml-1 group-hover/link:translate-x-1 transition-transform" />
           </Link>
         </CardContent>

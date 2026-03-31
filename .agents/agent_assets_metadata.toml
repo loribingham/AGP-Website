@@ -125,28 +125,28 @@ title = "Portfolio Siding 2"
 id = "Q0u1gEKZ7cPPxvFSicGWS"
 uri = "file://artifacts/agp-contractors/public/images/icon-decking.png"
 type = "image"
-title = "decking icon"
+title = "custom deck photo"
 
 [[generated]]
 id = "D0QXfKkoXFBS5jqV2LoPZ"
 uri = "file://artifacts/agp-contractors/public/images/icon-roofing.png"
 type = "image"
-title = "roofing icon"
+title = "roofing shingles photo"
 
 [[generated]]
 id = "UVAkGL1jwTv0FLXzeSIHj"
 uri = "file://artifacts/agp-contractors/public/images/icon-siding.png"
 type = "image"
-title = "siding icon"
+title = "siding panels photo"
 
 [[generated]]
 id = "8mitv45U52FOEiHgj4F7G"
 uri = "file://artifacts/agp-contractors/public/images/icon-gutters.png"
 type = "image"
-title = "gutters icon"
+title = "gutters roofline photo"
 
 [[generated]]
 id = "zzgF7C_p7n9TRW7yd8uBu"
 uri = "file://artifacts/agp-contractors/public/images/icon-windows.png"
 type = "image"
-title = "windows icon"
+title = "home windows photo"
