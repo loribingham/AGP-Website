@@ -3,14 +3,6 @@ import { Phone, Mail, MapPin } from "lucide-react";
 import { FaFacebook } from "react-icons/fa";
 
 export function Footer() {
-  const serviceAreas = [
-    "Anderson", "Asheville", "Clemson", "Cleveland", "Conestee", 
-    "Duncan", "Easley", "Fountain Inn", "Greenville", "Greer", 
-    "Hendersonville", "Landrum", "Lyman", "Marietta", "Mauldin", 
-    "Moore", "Piedmont", "Powdersville", "Seneca", "Simpsonville", 
-    "Slater", "Taylors", "Tigerville", "Travelers Rest", "Woodruff"
-  ];
-
   return (
     <footer className="bg-[#253252] pt-16 pb-8 border-t-4 border-primary">
       <div className="container mx-auto px-4 md:px-6">
@@ -83,14 +75,6 @@ export function Footer() {
               </li>
             </ul>
           </div>
-        </div>
-
-        {/* Service Areas */}
-        <div className="border-t border-white/10 pt-8 pb-8">
-          <h4 className="text-white/80 font-semibold mb-4 text-sm uppercase tracking-wider">Areas We Serve</h4>
-          <p className="text-gray-400 text-sm leading-relaxed">
-            {serviceAreas.join(", ")}
-          </p>
         </div>
 
         {/* Copyright */}
