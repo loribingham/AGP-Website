@@ -33,7 +33,7 @@ export function Header() {
           <img
             src="/images/agp-logo-transparent.png"
             alt="AGP Contractors"
-            className="h-14 w-auto object-contain"
+            className="h-[62px] w-auto object-contain"
           />
         </Link>
 
