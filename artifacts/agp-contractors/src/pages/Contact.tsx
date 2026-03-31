@@ -226,9 +226,19 @@ export function Contact() {
 
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
                 <h3 className="text-xl font-bold text-[#253252] mb-4">Service Areas</h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  We proudly serve builders across the Carolinas, including Greenville, Spartanburg, Anderson, Asheville, Hendersonville, and surrounding communities.
-                </p>
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    "Anderson", "Clemson", "Cleveland", "Conestee", "Duncan",
+                    "Easley", "Fountain Inn", "Greenville", "Greer", "Landrum",
+                    "Lyman", "Marietta", "Mauldin", "Moore", "Piedmont",
+                    "Powdersville", "Seneca", "Simpsonville", "Slater", "Taylors",
+                    "Tigerville", "Travelers Rest", "Woodruff"
+                  ].map((area) => (
+                    <span key={area} className="text-sm font-medium text-[#253252] bg-gray-100 px-3 py-1 rounded-full">
+                      {area}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
 
