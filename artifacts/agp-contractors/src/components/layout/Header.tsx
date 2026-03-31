@@ -37,35 +37,35 @@ export function Header() {
           />
         </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
-          <div
-            className="relative group"
-            onMouseEnter={() => setServicesOpen(true)}
-            onMouseLeave={() => setServicesOpen(false)}
-          >
-            <button
-              className="flex items-center gap-1 text-white hover:text-primary transition-colors font-medium py-2"
-              data-testid="nav-services"
+        {/* Desktop Nav + CTA */}
+        <div className="hidden md:flex items-center gap-8">
+          <nav className="flex items-center gap-8">
+            <div
+              className="relative group"
+              onMouseEnter={() => setServicesOpen(true)}
+              onMouseLeave={() => setServicesOpen(false)}
             >
-              Services <ChevronDown className="w-4 h-4" />
-            </button>
+              <button
+                className="flex items-center gap-1 text-white hover:text-primary transition-colors font-medium py-2"
+                data-testid="nav-services"
+              >
+                Services <ChevronDown className="w-4 h-4" />
+              </button>
 
-            <div className={`absolute top-full left-0 w-64 bg-white rounded-md shadow-xl py-2 transition-all duration-200 origin-top-left ${servicesOpen ? 'opacity-100 scale-100 pointer-events-auto' : 'opacity-0 scale-95 pointer-events-none'}`}>
-              <Link href="/services/siding" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Siding</Link>
-              <Link href="/services/roofing" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Roofing</Link>
-              <Link href="/services/gutters" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Gutters</Link>
-              <Link href="/services/windows" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Windows & Doors</Link>
-              <Link href="/services/decks" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Decks & Porches</Link>
+              <div className={`absolute top-full left-0 w-64 bg-white rounded-md shadow-xl py-2 transition-all duration-200 origin-top-left ${servicesOpen ? 'opacity-100 scale-100 pointer-events-auto' : 'opacity-0 scale-95 pointer-events-none'}`}>
+                <Link href="/services/siding" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Siding</Link>
+                <Link href="/services/roofing" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Roofing</Link>
+                <Link href="/services/gutters" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Gutters</Link>
+                <Link href="/services/windows" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Windows & Doors</Link>
+                <Link href="/services/decks" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Decks & Porches</Link>
+              </div>
             </div>
-          </div>
 
-          <Link href="/about" className="text-white hover:text-primary transition-colors font-medium">About Us</Link>
-          <Link href="/portfolio" className="text-white hover:text-primary transition-colors font-medium">Portfolio</Link>
-          <Link href="/contact" className="text-white hover:text-primary transition-colors font-medium">Contact</Link>
-        </nav>
+            <Link href="/about" className="text-white hover:text-primary transition-colors font-medium">About Us</Link>
+            <Link href="/portfolio" className="text-white hover:text-primary transition-colors font-medium">Portfolio</Link>
+            <Link href="/contact" className="text-white hover:text-primary transition-colors font-medium">Contact</Link>
+          </nav>
 
-        <div className="hidden md:block">
           <Button asChild className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold px-6">
             <Link href="/contact" data-testid="button-request-bid-header">
               <Phone className="w-4 h-4" />
