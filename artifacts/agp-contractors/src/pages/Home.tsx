@@ -21,7 +21,7 @@ export function Home() {
       <section className="relative min-h-[90vh] flex items-center justify-center pt-20 pb-32 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/home-hero.png" 
+            src="/images/home-hero.jpg" 
             alt="Craftsman home exterior" 
             className="w-full h-full object-cover object-center"
           />
