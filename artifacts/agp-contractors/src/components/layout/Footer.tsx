@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Home, Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import { FaFacebook } from "react-icons/fa";
 
 export function Footer() {
@@ -17,11 +17,12 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 mb-6 group inline-flex" data-testid="link-home-footer">
-              <Home className="w-7 h-7 text-primary" strokeWidth={2.5} />
-              <span className="text-3xl font-bold text-white tracking-tight">
-                AGP<span className="text-primary ml-1">Contractors</span>
-              </span>
+            <Link href="/" className="inline-flex mb-6" data-testid="link-home-footer">
+              <img
+                src="/images/agp-logo-transparent.png"
+                alt="AGP Contractors"
+                className="h-16 w-auto object-contain"
+              />
             </Link>
             <p className="text-gray-300 text-sm leading-relaxed max-w-xs">
               Your trusted trade partner for comprehensive exterior construction packages across the Carolinas. We save builders time and money.
