@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Hammer, ShieldCheck, Wrench, Sun, Droplets, CheckCircle2, type LucideIcon } from "lucide-react";
+import { ArrowRight, Layers, Home as HomeIcon, AlignJustify, CloudRain, AppWindow, CheckCircle2, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
@@ -74,35 +74,35 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
             <ExpertiseCard 
-              icon={Hammer}
+              icon={Layers}
               title="Custom Decking"
               desc="Scalable decking solutions for master-planned developments and custom builds."
               link="/services/decks"
               delay={0.1}
             />
             <ExpertiseCard 
-              icon={ShieldCheck}
+              icon={HomeIcon}
               title="Roofing Systems"
               desc="Efficient, high-quality roofing installations tailored for new construction timelines."
               link="/services/roofing"
               delay={0.2}
             />
             <ExpertiseCard 
-              icon={Wrench}
+              icon={AlignJustify}
               title="Premium Siding"
               desc="Expert installation of fiber cement, vinyl, and cedar siding for lasting protection."
               link="/services/siding"
               delay={0.3}
             />
             <ExpertiseCard 
-              icon={Droplets}
+              icon={CloudRain}
               title="Gutters"
               desc="Seamless gutter systems that protect your builds from water damage and keep drainage on point."
               link="/services/gutters"
               delay={0.4}
             />
             <ExpertiseCard 
-              icon={Sun}
+              icon={AppWindow}
               title="Windows & Doors"
               desc="Volume installation of energy-efficient windows and doors to keep projects moving."
               link="/services/windows"
