@@ -46,7 +46,7 @@ export function Header() {
               onMouseLeave={() => setServicesOpen(false)}
             >
               <button
-                className="flex items-center gap-1 text-white hover:text-primary transition-colors font-medium py-2"
+                className="flex items-center gap-1 text-white hover:text-gray-300 transition-colors font-medium py-2"
                 data-testid="nav-services"
               >
                 Services <ChevronDown className="w-4 h-4" />
@@ -61,9 +61,9 @@ export function Header() {
               </div>
             </div>
 
-            <Link href="/about" className="text-white hover:text-primary transition-colors font-medium">About Us</Link>
-            <Link href="/portfolio" className="text-white hover:text-primary transition-colors font-medium">Portfolio</Link>
-            <Link href="/contact" className="text-white hover:text-primary transition-colors font-medium">Contact</Link>
+            <Link href="/about" className="text-white hover:text-gray-300 transition-colors font-medium">About Us</Link>
+            <Link href="/portfolio" className="text-white hover:text-gray-300 transition-colors font-medium">Portfolio</Link>
+            <Link href="/contact" className="text-white hover:text-gray-300 transition-colors font-medium">Contact</Link>
           </nav>
 
           <Button asChild className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold px-6">
