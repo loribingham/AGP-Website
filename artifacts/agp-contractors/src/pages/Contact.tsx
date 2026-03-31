@@ -126,17 +126,20 @@ export function Contact() {
                 <div className="space-y-3">
                   <Label className="text-base">Services interested in</Label>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 bg-gray-50 rounded-lg border border-gray-100">
-                    {["Siding", "Roofing", "Gutters", "Windows", "Decks/Railings/Screened Porches", "Other"].map((service) => (
+                    {["Siding", "Roofing", "Gutters", "Windows", "Decks/Railings/Screened Porches", "Other"].map((service) => {
+                      const serviceId = `service-${service.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+                      return (
                       <div key={service} className="flex items-center space-x-2">
-                        <Checkbox id={`service-${service}`} name="services" value={service} />
+                        <Checkbox id={serviceId} name="services" value={service} />
                         <label
-                          htmlFor={`service-${service}`}
+                          htmlFor={serviceId}
                           className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-gray-700"
                         >
                           {service}
                         </label>
                       </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
 
