@@ -16,7 +16,7 @@ export function About() {
       <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/about-hero.png" 
+            src="/images/about-hero.jpg" 
             alt="AGP Contractors Team" 
             className="w-full h-full object-cover object-center"
           />
