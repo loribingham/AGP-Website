@@ -178,98 +178,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* 4. Core Values */}
-      <section className="py-24 bg-gray-50 border-y border-gray-200">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-foreground mb-4">Our Core Values</h2>
-            <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <ValueCard 
-              number="01"
-              title="People First"
-              desc="We succeed together by pursuing a common goal. We respect every role, support one another, and put the team ahead of ourselves."
-            />
-            <ValueCard 
-              number="02"
-              title="Take Ownership"
-              desc="We take responsibility for our work, actions, and growth. We encourage bold ideas, persistence, and accountability."
-            />
-            <ValueCard 
-              number="03"
-              title="Exceed Expectations"
-              desc="We go beyond the task at hand by delivering consistent quality, thoughtful communication, and professional results."
-            />
-            <ValueCard 
-              number="04"
-              title="Give Back"
-              desc="We serve others with our time, talents, and resources - supporting our families, friends, and community to make a lasting impact together."
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* 5. Testimonials */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 md:px-6">
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="max-w-4xl mx-auto text-center relative"
-          >
-            <div className="text-[120px] font-serif text-[#253252]/10 absolute -top-16 left-1/2 -translate-x-1/2 select-none leading-none z-0">
-              "
-            </div>
-            <div className="relative z-10">
-              <p className="text-2xl md:text-4xl text-[#253252] font-medium italic leading-snug mb-10">
-                "I have been working with AGP for years. The quality of craftsmanship they provide is not only exceptional but their attention to detail, quality control and communication exceeds anyone else. Thank you for your hard work."
-              </p>
-              <div className="flex items-center justify-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-[#253252] flex items-center justify-center text-white font-bold text-xl">
-                  MW
-                </div>
-                <div className="text-left">
-                  <h4 className="font-bold text-lg text-foreground">Michael West</h4>
-                  <p className="text-primary font-medium">ARHomes</p>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* 6. Video Placeholder */}
-      <section className="py-24 bg-[#253252] relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-extrabold text-white mb-4">Watch Our Story</h2>
-            <div className="w-24 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
-            <p className="text-xl text-gray-300">
-              See how AGP's process delivers consistent quality for builders across the Carolinas.
-            </p>
-          </div>
-
-          <div className="max-w-5xl mx-auto relative group cursor-pointer rounded-2xl overflow-hidden shadow-2xl ring-4 ring-white/10">
-            {/* TODO: Add actual video src here when available */}
-            <img 
-              src="/images/home-video-thumb.png" 
-              alt="Video Thumbnail" 
-              className="w-full aspect-video object-cover transition-transform duration-700 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
-              <div className="w-20 h-20 bg-primary/90 rounded-full flex items-center justify-center shadow-2xl backdrop-blur-sm group-hover:scale-110 transition-transform duration-300">
-                <div className="w-0 h-0 border-t-[12px] border-t-transparent border-l-[20px] border-l-white border-b-[12px] border-b-transparent ml-2" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. CTA Banner */}
+      {/* 4. CTA Banner */}
       <section className="py-24 bg-primary text-center">
         <div className="container mx-auto px-4 md:px-6">
           <motion.div
@@ -322,18 +231,3 @@ function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: LucideI
   );
 }
 
-function ValueCard({ number, title, desc }: { number: string, title: string, desc: string }) {
-  return (
-    <Card className="border-none shadow-sm hover:shadow-md transition-shadow bg-white">
-      <CardContent className="p-8 flex gap-6">
-        <div className="shrink-0 text-5xl font-black text-gray-100 opacity-80 leading-none pointer-events-none select-none">
-          {number}
-        </div>
-        <div>
-          <h3 className="text-2xl font-bold text-[#253252] mb-3">{title}</h3>
-          <p className="text-muted-foreground leading-relaxed">{desc}</p>
-        </div>
-      </CardContent>
-    </Card>
-  );
-}
