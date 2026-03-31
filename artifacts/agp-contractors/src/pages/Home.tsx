@@ -133,7 +133,7 @@ export function Home() {
                 <div className="flex gap-4">
                   <div className="shrink-0 mt-1">
                     <div className="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center border border-primary/30">
-                      <CheckCircle2 className="w-6 h-6 text-primary" />
+                      <CheckCircle2 className="w-6 h-6 text-white" />
                     </div>
                   </div>
                   <div>
@@ -145,7 +145,7 @@ export function Home() {
                 <div className="flex gap-4">
                   <div className="shrink-0 mt-1">
                     <div className="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center border border-primary/30">
-                      <CheckCircle2 className="w-6 h-6 text-primary" />
+                      <CheckCircle2 className="w-6 h-6 text-white" />
                     </div>
                   </div>
                   <div>
