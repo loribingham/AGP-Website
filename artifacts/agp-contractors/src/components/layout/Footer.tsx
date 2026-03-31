@@ -6,9 +6,9 @@ export function Footer() {
   return (
     <footer className="bg-[#253252] pt-16 pb-8 border-t-4 border-primary">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 mb-12">
           {/* Brand */}
-          <div className="lg:col-span-1">
+          <div>
             <Link href="/" className="inline-flex mb-6" data-testid="link-home-footer">
               <img
                 src="/images/agp-logo-transparent.png"
@@ -37,7 +37,7 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div className="lg:col-span-2">
+          <div>
             <h3 className="text-white font-bold text-lg mb-6 uppercase tracking-wider relative inline-block">
               Contact Us
               <span className="absolute -bottom-2 left-0 w-1/2 h-1 bg-primary"></span>
