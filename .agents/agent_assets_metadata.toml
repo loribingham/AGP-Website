@@ -120,3 +120,33 @@ id = "JXRIZDKoffIjlBhaRSEKJ"
 uri = "file://artifacts/agp-contractors/public/images/portfolio-siding-2.png"
 type = "image"
 title = "Portfolio Siding 2"
+
+[[generated]]
+id = "Q0u1gEKZ7cPPxvFSicGWS"
+uri = "file://artifacts/agp-contractors/public/images/icon-decking.png"
+type = "image"
+title = "decking icon"
+
+[[generated]]
+id = "D0QXfKkoXFBS5jqV2LoPZ"
+uri = "file://artifacts/agp-contractors/public/images/icon-roofing.png"
+type = "image"
+title = "roofing icon"
+
+[[generated]]
+id = "UVAkGL1jwTv0FLXzeSIHj"
+uri = "file://artifacts/agp-contractors/public/images/icon-siding.png"
+type = "image"
+title = "siding icon"
+
+[[generated]]
+id = "8mitv45U52FOEiHgj4F7G"
+uri = "file://artifacts/agp-contractors/public/images/icon-gutters.png"
+type = "image"
+title = "gutters icon"
+
+[[generated]]
+id = "zzgF7C_p7n9TRW7yd8uBu"
+uri = "file://artifacts/agp-contractors/public/images/icon-windows.png"
+type = "image"
+title = "windows icon"

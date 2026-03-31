@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Layers, Home as HomeIcon, AlignJustify, CloudRain, AppWindow, CheckCircle2, type LucideIcon } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
@@ -74,35 +74,35 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
             <ExpertiseCard 
-              icon={Layers}
+              image="/images/icon-decking.png"
               title="Custom Decking"
               desc="Scalable decking solutions for master-planned developments and custom builds."
               link="/services/decks"
               delay={0.1}
             />
             <ExpertiseCard 
-              icon={HomeIcon}
+              image="/images/icon-roofing.png"
               title="Roofing Systems"
               desc="Efficient, high-quality roofing installations tailored for new construction timelines."
               link="/services/roofing"
               delay={0.2}
             />
             <ExpertiseCard 
-              icon={AlignJustify}
+              image="/images/icon-siding.png"
               title="Premium Siding"
               desc="Expert installation of fiber cement, vinyl, and cedar siding for lasting protection."
               link="/services/siding"
               delay={0.3}
             />
             <ExpertiseCard 
-              icon={CloudRain}
+              image="/images/icon-gutters.png"
               title="Gutters"
               desc="Seamless gutter systems that protect your builds from water damage and keep drainage on point."
               link="/services/gutters"
               delay={0.4}
             />
             <ExpertiseCard 
-              icon={AppWindow}
+              image="/images/icon-windows.png"
               title="Windows & Doors"
               desc="Volume installation of energy-efficient windows and doors to keep projects moving."
               link="/services/windows"
@@ -212,7 +212,7 @@ export function Home() {
   );
 }
 
-function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: LucideIcon, title: string, desc: string, link: string, delay: number }) {
+function ExpertiseCard({ image, title, desc, link, delay }: { image: string, title: string, desc: string, link: string, delay: number }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -222,8 +222,8 @@ function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: LucideI
     >
       <Card className="h-full border-border/50 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-white/50 backdrop-blur-sm group">
         <CardContent className="p-8">
-          <div className="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors border border-gray-100 group-hover:border-primary/20">
-            <Icon className="w-7 h-7 text-primary" strokeWidth={2} />
+          <div className="w-16 h-16 mb-6">
+            <img src={image} alt={title} className="w-full h-full object-contain" />
           </div>
           <h3 className="text-2xl font-bold text-[#253252] mb-3">{title}</h3>
           <p className="text-muted-foreground mb-6 line-clamp-3 leading-relaxed">
