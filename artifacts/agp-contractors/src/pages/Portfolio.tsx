@@ -36,7 +36,7 @@ export function Portfolio() {
 
   return (
     <Layout>
-      <div className="bg-[#1E2A4A] text-white py-20 px-4">
+      <div className="bg-[#253252] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-5xl font-black mb-6">Our Work</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
@@ -79,7 +79,7 @@ export function Portfolio() {
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy"
                       />
-                      <div className="absolute inset-0 bg-[#1E2A4A]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                      <div className="absolute inset-0 bg-[#253252]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
                         <ZoomIn className="text-white w-10 h-10 transform scale-50 group-hover:scale-100 transition-transform duration-300" />
                       </div>
                     </div>

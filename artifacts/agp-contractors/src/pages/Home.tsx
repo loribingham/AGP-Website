@@ -25,8 +25,8 @@ export function Home() {
             alt="Craftsman home exterior" 
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-[#1E2A4A]/80 mix-blend-multiply" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1E2A4A]/60 via-transparent to-[#1E2A4A]" />
+          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#253252]/60 via-transparent to-[#253252]" />
         </div>
         
         <div className="container mx-auto px-4 md:px-6 relative z-10">
@@ -106,7 +106,7 @@ export function Home() {
       </section>
 
       {/* 3. Why Partner With Us */}
-      <section className="py-24 bg-[#1E2A4A] overflow-hidden">
+      <section className="py-24 bg-[#253252] overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div 
@@ -148,7 +148,7 @@ export function Home() {
                 </div>
               </div>
               
-              <Button asChild size="lg" className="mt-12 bg-white text-[#1E2A4A] hover:bg-gray-100 font-bold px-8">
+              <Button asChild size="lg" className="mt-12 bg-white text-[#253252] hover:bg-gray-100 font-bold px-8">
                 <Link href="/about">Learn More About Us</Link>
               </Button>
             </motion.div>
@@ -220,15 +220,15 @@ export function Home() {
             viewport={{ once: true }}
             className="max-w-4xl mx-auto text-center relative"
           >
-            <div className="text-[120px] font-serif text-[#1E2A4A]/10 absolute -top-16 left-1/2 -translate-x-1/2 select-none leading-none z-0">
+            <div className="text-[120px] font-serif text-[#253252]/10 absolute -top-16 left-1/2 -translate-x-1/2 select-none leading-none z-0">
               "
             </div>
             <div className="relative z-10">
-              <p className="text-2xl md:text-4xl text-[#1E2A4A] font-medium italic leading-snug mb-10">
+              <p className="text-2xl md:text-4xl text-[#253252] font-medium italic leading-snug mb-10">
                 "I have been working with AGP for years. The quality of craftsmanship they provide is not only exceptional but their attention to detail, quality control and communication exceeds anyone else. Thank you for your hard work."
               </p>
               <div className="flex items-center justify-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-[#1E2A4A] flex items-center justify-center text-white font-bold text-xl">
+                <div className="w-12 h-12 rounded-full bg-[#253252] flex items-center justify-center text-white font-bold text-xl">
                   MW
                 </div>
                 <div className="text-left">
@@ -242,7 +242,7 @@ export function Home() {
       </section>
 
       {/* 6. Video Placeholder */}
-      <section className="py-24 bg-[#1E2A4A] relative overflow-hidden">
+      <section className="py-24 bg-[#253252] relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="text-center mb-12">
@@ -284,7 +284,7 @@ export function Home() {
             <p className="text-xl text-white/90 mb-10 font-medium">
               Contact us to discuss your upcoming builds and request a competitive bid.
             </p>
-            <Button asChild size="lg" className="bg-[#1E2A4A] hover:bg-[#1E2A4A]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
+            <Button asChild size="lg" className="bg-[#253252] hover:bg-[#253252]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
               <Link href="/contact" data-testid="button-bottom-cta">
                 Request a Bid
               </Link>
@@ -309,11 +309,11 @@ function ExpertiseCard({ icon: Icon, title, desc, link, delay }: { icon: LucideI
           <div className="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors border border-gray-100 group-hover:border-primary/20">
             <Icon className="w-7 h-7 text-primary" strokeWidth={2} />
           </div>
-          <h3 className="text-2xl font-bold text-[#1E2A4A] mb-3">{title}</h3>
+          <h3 className="text-2xl font-bold text-[#253252] mb-3">{title}</h3>
           <p className="text-muted-foreground mb-6 line-clamp-3 leading-relaxed">
             {desc}
           </p>
-          <Link href={link} className="inline-flex items-center text-primary font-bold hover:text-[#1E2A4A] transition-colors group/link">
+          <Link href={link} className="inline-flex items-center text-primary font-bold hover:text-[#253252] transition-colors group/link">
             Learn more <ArrowRight className="w-4 h-4 ml-1 group-hover/link:translate-x-1 transition-transform" />
           </Link>
         </CardContent>
@@ -330,7 +330,7 @@ function ValueCard({ number, title, desc }: { number: string, title: string, des
           {number}
         </div>
         <div>
-          <h3 className="text-2xl font-bold text-[#1E2A4A] mb-3">{title}</h3>
+          <h3 className="text-2xl font-bold text-[#253252] mb-3">{title}</h3>
           <p className="text-muted-foreground leading-relaxed">{desc}</p>
         </div>
       </CardContent>

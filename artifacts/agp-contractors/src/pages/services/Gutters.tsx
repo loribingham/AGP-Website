@@ -19,7 +19,7 @@ export function GuttersService() {
 
   return (
     <Layout>
-      <section className="bg-[#1E2A4A] text-white py-20 px-4">
+      <section className="bg-[#253252] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Gutter Installation</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
@@ -43,7 +43,7 @@ export function GuttersService() {
           </div>
 
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#1E2A4A] mb-6">Seamless Water Management</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Seamless Water Management</h2>
             <p>
               Proper water management is essential for the long-term integrity of any new home. AGP Contractors provides custom seamless gutter installations that seamlessly integrate with our roofing and siding packages.
             </p>
@@ -56,7 +56,7 @@ export function GuttersService() {
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
-            <h3 className="text-2xl font-bold text-[#1E2A4A] mb-4">Complete your exterior package.</h3>
+            <h3 className="text-2xl font-bold text-[#253252] mb-4">Complete your exterior package.</h3>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
               Add seamless gutters to your AGP exterior scope of work.
             </p>

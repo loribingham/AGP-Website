@@ -55,7 +55,7 @@ export function Contact() {
 
   return (
     <Layout>
-      <div className="bg-[#1E2A4A] text-white py-20 px-4">
+      <div className="bg-[#253252] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Contact Us</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
@@ -71,7 +71,7 @@ export function Contact() {
             
             {/* Form Column */}
             <div className="lg:col-span-3 bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-              <h2 className="text-3xl font-bold text-[#1E2A4A] mb-8">Send us a message</h2>
+              <h2 className="text-3xl font-bold text-[#253252] mb-8">Send us a message</h2>
               
               {submitStatus === 'success' && (
                 <Alert className="mb-8 bg-green-50 border-green-200 text-green-800">
@@ -166,7 +166,7 @@ export function Contact() {
 
             {/* Info Column */}
             <div className="lg:col-span-2 space-y-8">
-              <div className="bg-[#1E2A4A] p-8 rounded-2xl text-white shadow-xl">
+              <div className="bg-[#253252] p-8 rounded-2xl text-white shadow-xl">
                 <h3 className="text-2xl font-bold mb-8 flex items-center gap-2">
                   Contact Information
                 </h3>
@@ -225,7 +225,7 @@ export function Contact() {
               </div>
 
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                <h3 className="text-xl font-bold text-[#1E2A4A] mb-4">Service Areas</h3>
+                <h3 className="text-xl font-bold text-[#253252] mb-4">Service Areas</h3>
                 <p className="text-muted-foreground leading-relaxed">
                   We proudly serve builders across the Carolinas, including Greenville, Spartanburg, Anderson, Asheville, Hendersonville, and surrounding communities.
                 </p>

@@ -20,7 +20,7 @@ export function About() {
             alt="AGP Contractors Team" 
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-[#1E2A4A]/80 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
         </div>
         
         <div className="container mx-auto px-4 relative z-10 text-center">
@@ -33,7 +33,7 @@ export function About() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <div className="prose prose-lg md:prose-xl mx-auto text-muted-foreground">
-            <p className="text-2xl text-[#1E2A4A] font-medium leading-relaxed mb-8 border-l-4 border-primary pl-6">
+            <p className="text-2xl text-[#253252] font-medium leading-relaxed mb-8 border-l-4 border-primary pl-6">
               AGP Contractors is a premier exterior construction partner serving high-end production, semi-custom, and custom home builders across the Carolinas.
             </p>
             <p className="mb-6">
@@ -50,7 +50,7 @@ export function About() {
       <section className="py-24 bg-gray-50 border-y border-gray-200">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-[#1E2A4A] mb-4">Our Core Values</h2>
+            <h2 className="text-4xl font-extrabold text-[#253252] mb-4">Our Core Values</h2>
             <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
           </div>
 
@@ -83,7 +83,7 @@ export function About() {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-[#1E2A4A] mb-4">Leadership Team</h2>
+            <h2 className="text-4xl font-extrabold text-[#253252] mb-4">Leadership Team</h2>
             <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
           </div>
 
@@ -91,10 +91,10 @@ export function About() {
             {[1, 2, 3, 4].map((i) => (
               <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow">
                 <CardContent className="p-8 text-center">
-                  <div className="w-24 h-24 bg-[#1E2A4A] text-white rounded-full mx-auto flex items-center justify-center text-2xl font-bold mb-6">
+                  <div className="w-24 h-24 bg-[#253252] text-white rounded-full mx-auto flex items-center justify-center text-2xl font-bold mb-6">
                     TM
                   </div>
-                  <h3 className="text-xl font-bold text-[#1E2A4A] mb-1">Team Member</h3>
+                  <h3 className="text-xl font-bold text-[#253252] mb-1">Team Member</h3>
                   <p className="text-primary font-medium text-sm uppercase tracking-wider mb-4">Title Position</p>
                   <p className="text-muted-foreground text-sm">
                     Bringing years of expertise in construction management and builder relations to ensure project success.
@@ -107,7 +107,7 @@ export function About() {
       </section>
 
       {/* Promise CTA */}
-      <section className="py-24 bg-[#1E2A4A] text-center">
+      <section className="py-24 bg-[#253252] text-center">
         <div className="container mx-auto px-4 md:px-6">
           <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
             We show up. We communicate. We deliver.
@@ -131,7 +131,7 @@ function ValueCard({ icon: Icon, title, desc }: { icon: LucideIcon, title: strin
         <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
           <Icon className="w-8 h-8 text-primary" strokeWidth={2} />
         </div>
-        <h3 className="text-xl font-bold text-[#1E2A4A] mb-3">{title}</h3>
+        <h3 className="text-xl font-bold text-[#253252] mb-3">{title}</h3>
         <p className="text-muted-foreground text-sm leading-relaxed">{desc}</p>
       </CardContent>
     </Card>

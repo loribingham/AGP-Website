@@ -12,7 +12,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-[#1E2A4A] pt-16 pb-8 border-t-4 border-primary">
+    <footer className="bg-[#253252] pt-16 pb-8 border-t-4 border-primary">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}

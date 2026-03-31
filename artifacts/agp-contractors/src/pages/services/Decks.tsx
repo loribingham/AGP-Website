@@ -19,7 +19,7 @@ export function DecksService() {
 
   return (
     <Layout>
-      <section className="bg-[#1E2A4A] text-white py-20 px-4">
+      <section className="bg-[#253252] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Decks, Railings & Screened Porches</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
@@ -43,7 +43,7 @@ export function DecksService() {
           </div>
 
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#1E2A4A] mb-6">Exceptional Outdoor Living Spaces</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Exceptional Outdoor Living Spaces</h2>
             <p>
               Outdoor living spaces have become a major selling point for modern homebuyers. AGP Contractors builds high-quality, code-compliant decks, custom railings, and fully finished screened porches that add significant value to your homes.
             </p>
@@ -56,7 +56,7 @@ export function DecksService() {
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
-            <h3 className="text-2xl font-bold text-[#1E2A4A] mb-4">Elevate your homes' outdoor appeal.</h3>
+            <h3 className="text-2xl font-bold text-[#253252] mb-4">Elevate your homes' outdoor appeal.</h3>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
               Let AGP Contractors build the outdoor spaces your buyers are looking for.
             </p>
