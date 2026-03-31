@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Hammer, ShieldCheck, Wrench, Sun, CheckCircle2, type LucideIcon } from "lucide-react";
+import { ArrowRight, Hammer, ShieldCheck, Wrench, Sun, Droplets, CheckCircle2, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
@@ -72,7 +72,7 @@ export function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
             <ExpertiseCard 
               icon={Hammer}
               title="Custom Decking"
@@ -95,11 +95,18 @@ export function Home() {
               delay={0.3}
             />
             <ExpertiseCard 
+              icon={Droplets}
+              title="Gutters"
+              desc="Seamless gutter systems that protect your builds from water damage and keep drainage on point."
+              link="/services/gutters"
+              delay={0.4}
+            />
+            <ExpertiseCard 
               icon={Sun}
               title="Windows & Doors"
               desc="Volume installation of energy-efficient windows and doors to keep projects moving."
               link="/services/windows"
-              delay={0.4}
+              delay={0.5}
             />
           </div>
         </div>
