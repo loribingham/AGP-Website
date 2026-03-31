@@ -1,0 +1,122 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "l_e8oeGLe9I3aNJv2A_cM"
+uri = "file://artifacts/agp-contractors/public/images/home-hero.png"
+type = "image"
+title = "Home hero exterior"
+
+[[generated]]
+id = "7ZZBHm85fB3EWqD2J1Gcl"
+uri = "file://artifacts/agp-contractors/public/images/home-why-us.png"
+type = "image"
+title = "Why partner with us"
+
+[[generated]]
+id = "071u6K0oO_VUUAt_Vqz61"
+uri = "file://artifacts/agp-contractors/public/images/home-video-thumb.png"
+type = "image"
+title = "Video thumbnail team"
+
+[[generated]]
+id = "1nKVjzvKpD-A9P_5kLh8D"
+uri = "file://artifacts/agp-contractors/public/images/siding-1.png"
+type = "image"
+title = "Siding image 1"
+
+[[generated]]
+id = "ru4BD5vOmGIniZJU0NPhn"
+uri = "file://artifacts/agp-contractors/public/images/siding-2.png"
+type = "image"
+title = "Siding image 2"
+
+[[generated]]
+id = "8QJkJf1jN_QHmwBDHDnz7"
+uri = "file://artifacts/agp-contractors/public/images/roofing-1.png"
+type = "image"
+title = "Roofing image 1"
+
+[[generated]]
+id = "Zo3Wg_9PNaKdnKKHJCCL7"
+uri = "file://artifacts/agp-contractors/public/images/roofing-2.png"
+type = "image"
+title = "Roofing image 2"
+
+[[generated]]
+id = "mwJi3ert0Q9YyGLmuciJJ"
+uri = "file://artifacts/agp-contractors/public/images/gutters-1.png"
+type = "image"
+title = "Gutters image 1"
+
+[[generated]]
+id = "EhvlLo1RxlBEaWKZOvQVK"
+uri = "file://artifacts/agp-contractors/public/images/windows-1.png"
+type = "image"
+title = "Windows image 1"
+
+[[generated]]
+id = "T-tGVn_FDGpEfMoGkCefA"
+uri = "file://artifacts/agp-contractors/public/images/decks-1.png"
+type = "image"
+title = "Decks image 1"
+
+[[generated]]
+id = "N8NnNB3OBENul-Q9L1ozz"
+uri = "file://artifacts/agp-contractors/public/images/gutters-2.png"
+type = "image"
+title = "Gutters image 2"
+
+[[generated]]
+id = "QbNC2YQV0Q0yDI4AdKOCg"
+uri = "file://artifacts/agp-contractors/public/images/windows-2.png"
+type = "image"
+title = "Windows image 2"
+
+[[generated]]
+id = "ASn4-MlS3nJhXjORBIWqI"
+uri = "file://artifacts/agp-contractors/public/images/decks-2.png"
+type = "image"
+title = "Decks image 2"
+
+[[generated]]
+id = "UauuLaEBF_0vK-FMVvJ7E"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-siding-1.png"
+type = "image"
+title = "Portfolio Siding 1"
+
+[[generated]]
+id = "DlhwRgVeFBBqwJCLujw-e"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-roofing-1.png"
+type = "image"
+title = "Portfolio Roofing 1"
+
+[[generated]]
+id = "cw7-GFXixxPuWEKTjXc2l"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-gutters-1.png"
+type = "image"
+title = "Portfolio Gutters 1"
+
+[[generated]]
+id = "FK_6DQZMlnXI2hZUg7rgZ"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-windows-1.png"
+type = "image"
+title = "Portfolio Windows 1"
+
+[[generated]]
+id = "ICoNTmZuTlWC4U54LZIGe"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-decks-1.png"
+type = "image"
+title = "Portfolio Decks 1"
+
+[[generated]]
+id = "f06cdoj5pbc23_5GAany1"
+uri = "file://artifacts/agp-contractors/public/images/about-hero.png"
+type = "image"
+title = "About Team Hero"
+
+[[generated]]
+id = "JXRIZDKoffIjlBhaRSEKJ"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-siding-2.png"
+type = "image"
+title = "Portfolio Siding 2"

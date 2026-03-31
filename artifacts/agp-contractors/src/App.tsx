@@ -1,0 +1,56 @@
+import { useEffect } from "react";
+import { Switch, Route, Router as WouterRouter } from "wouter";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { Toaster } from "@/components/ui/toaster";
+import { TooltipProvider } from "@/components/ui/tooltip";
+
+// Pages
+import NotFound from "@/pages/not-found";
+import { Home } from "@/pages/Home";
+import { About } from "@/pages/About";
+import { Contact } from "@/pages/Contact";
+import { Portfolio } from "@/pages/Portfolio";
+
+// Service Pages (Stubbed imports for now, will create next)
+import { SidingService } from "@/pages/services/Siding";
+import { RoofingService } from "@/pages/services/Roofing";
+import { GuttersService } from "@/pages/services/Gutters";
+import { WindowsService } from "@/pages/services/Windows";
+import { DecksService } from "@/pages/services/Decks";
+
+const queryClient = new QueryClient();
+
+function Router() {
+  return (
+    <Switch>
+      <Route path="/" component={Home} />
+      <Route path="/about" component={About} />
+      <Route path="/contact" component={Contact} />
+      <Route path="/portfolio" component={Portfolio} />
+      
+      {/* Services */}
+      <Route path="/services/siding" component={SidingService} />
+      <Route path="/services/roofing" component={RoofingService} />
+      <Route path="/services/gutters" component={GuttersService} />
+      <Route path="/services/windows" component={WindowsService} />
+      <Route path="/services/decks" component={DecksService} />
+      
+      <Route component={NotFound} />
+    </Switch>
+  );
+}
+
+function App() {
+  return (
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+          <Router />
+        </WouterRouter>
+        <Toaster />
+      </TooltipProvider>
+    </QueryClientProvider>
+  );
+}
+
+export default App;
