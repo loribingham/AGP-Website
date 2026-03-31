@@ -11,7 +11,7 @@ import { FaFacebook } from "react-icons/fa";
 
 export function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error' | 'unconfigured'>('idle');
 
   useEffect(() => {
     document.title = "Contact Us | AGP Contractors";
@@ -26,16 +26,13 @@ export function Contact() {
     const formData = new FormData(form);
 
     try {
-      // Set VITE_FORMSPREE_ID in your environment or .env file to your Formspree form ID.
-      // Sign up free at https://formspree.io, create a form, and copy the ID (e.g. xwkgabcd).
       const formspreeId = import.meta.env.VITE_FORMSPREE_ID as string | undefined;
       if (!formspreeId) {
-        console.warn("VITE_FORMSPREE_ID is not set. Contact form submissions will not be delivered. See MIGRATION.md for setup instructions.");
+        setSubmitStatus('unconfigured');
+        setIsSubmitting(false);
+        return;
       }
-      const endpoint = formspreeId
-        ? `https://formspree.io/f/${formspreeId}`
-        : "https://formspree.io/f/YOUR_FORMSPREE_ID";
-      const response = await fetch(endpoint, {
+      const response = await fetch(`https://formspree.io/f/${formspreeId}`, {
         method: "POST",
         body: formData,
         headers: {
@@ -92,6 +89,19 @@ export function Contact() {
                   <AlertTitle>Error</AlertTitle>
                   <AlertDescription>
                     There was a problem sending your message. Please try again or call us directly.
+                  </AlertDescription>
+                </Alert>
+              )}
+
+              {submitStatus === 'unconfigured' && (
+                <Alert className="mb-8 bg-amber-50 border-amber-200 text-amber-800">
+                  <AlertCircle className="h-4 w-4 text-amber-600" />
+                  <AlertTitle>Form not yet configured</AlertTitle>
+                  <AlertDescription>
+                    The contact form requires a Formspree account to deliver submissions. Please call us at{" "}
+                    <a href="tel:8646253788" className="font-semibold underline">864-625-3788</a> or email{" "}
+                    <a href="mailto:agp@agpcontractors.com" className="font-semibold underline">agp@agpcontractors.com</a> directly.
+                    See MIGRATION.md for setup instructions.
                   </AlertDescription>
                 </Alert>
               )}

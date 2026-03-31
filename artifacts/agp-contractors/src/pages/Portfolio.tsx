@@ -25,7 +25,7 @@ export function Portfolio() {
     { id: 1, category: "siding", src: "/images/portfolio-siding-1.png", alt: "Siding project 1" },
     { id: 2, category: "siding", src: "/images/portfolio-siding-2.png", alt: "Siding project 2" },
     { id: 3, category: "roofing", src: "/images/portfolio-roofing-1.png", alt: "Roofing project 1" },
-    { id: 4, category: "roofing", src: "/images/portfolio-roofing-1.png", alt: "Roofing project 2" }, // Reusing image since only 1 generated for some due to limit, ideally 2 unique
+    { id: 4, category: "roofing", src: "/images/portfolio-roofing-1.png", alt: "Roofing project 2" },
     { id: 5, category: "gutters", src: "/images/portfolio-gutters-1.png", alt: "Gutters project 1" },
     { id: 6, category: "gutters", src: "/images/portfolio-gutters-1.png", alt: "Gutters project 2" },
     { id: 7, category: "windows", src: "/images/portfolio-windows-1.png", alt: "Windows project 1" },

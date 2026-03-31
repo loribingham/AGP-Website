@@ -11,7 +11,7 @@ import { About } from "@/pages/About";
 import { Contact } from "@/pages/Contact";
 import { Portfolio } from "@/pages/Portfolio";
 
-// Service Pages (Stubbed imports for now, will create next)
+// Service Pages
 import { SidingService } from "@/pages/services/Siding";
 import { RoofingService } from "@/pages/services/Roofing";
 import { GuttersService } from "@/pages/services/Gutters";
