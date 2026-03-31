@@ -19,22 +19,19 @@ export function SidingService() {
 
   return (
     <Layout>
-      {/* Hero */}
       <section className="bg-[#253252] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Premium Siding Solutions</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
           <p className="text-xl text-gray-300">
-            Expert installation of fiber cement, vinyl, and cedar siding for lasting protection and superior curb appeal.
+            Industry-leading siding materials installed with precision — built for durability, performance, and long-term curb appeal.
           </p>
         </div>
       </section>
 
-      {/* Content */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          
-          {/* Carousel */}
+
           <div className="mb-16 overflow-hidden rounded-2xl shadow-xl" ref={emblaRef}>
             <div className="flex">
               {images.map((src, index) => (
@@ -45,33 +42,39 @@ export function SidingService() {
             </div>
           </div>
 
-          {/* Brands */}
           <div className="mb-16 pb-12 border-b border-gray-100">
             <h3 className="text-center text-sm font-bold uppercase tracking-wider text-muted-foreground mb-8">Trusted Materials & Partners</h3>
             <div className="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-70">
               <span className="text-xl font-bold text-[#253252]">James Hardie</span>
               <span className="text-xl font-bold text-[#253252]">ColorPlus® Technology</span>
               <span className="text-xl font-bold text-[#253252]">LP SmartSide®</span>
-              <span className="text-xl font-bold text-[#253252]">Vinyl</span>
               <span className="text-xl font-bold text-[#253252]">Haida Skirl</span>
+              <span className="text-xl font-bold text-[#253252]">Trespa</span>
+              <span className="text-xl font-bold text-[#253252]">CertainTeed</span>
             </div>
           </div>
 
-          {/* Description */}
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#253252] mb-6">Siding Built for Production & Custom Homes</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Siding Installation</h2>
             <p>
-              As a specialized exterior contractor, AGP Contractors provides comprehensive siding solutions for new construction projects. We understand that siding is one of the most critical phases in the building process, directly impacting dry-in timelines and final aesthetic quality.
+              At AGP Exteriors, we provide professional siding installation using industry-leading materials designed for durability, performance, and long-term curb appeal. Our team focuses on precision installation and attention to detail, ensuring each project meets both structural and aesthetic standards.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Trusted Siding Products</h3>
             <p>
-              Our experienced crews are trained in the specific installation requirements of premium materials like James Hardie fiber cement, LP SmartSide, traditional vinyl, and specialty products like Haida Skirl wavy cedar. We strictly adhere to manufacturer specifications to ensure full warranty coverage for your buyers.
+              We work with a variety of trusted siding products, including James Hardie fiber cement siding, as well as factory-finished ColorPlus Technology products that provide consistent color and long-lasting finishes. We also use LP SmartSide, where AGP Exteriors is a Certified Installer, allowing us to deliver siding systems installed according to manufacturer standards.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Premium & Specialty Materials</h3>
             <p>
-              By partnering with AGP for your siding needs, builders eliminate the friction of scheduling separate crews. Our project managers coordinate seamlessly with your superintendents, keeping the job site clean, safe, and moving forward efficiently.
+              Our team also installs premium materials such as Haida Skirl siding for distinctive architectural designs and Trespa panels for modern exterior applications. To complete the exterior envelope, we use high-quality trim products like MiraTEC composite trim for clean lines and durability, along with siding solutions from CertainTeed.
+            </p>
+
+            <p className="mt-6">
+              By working with proven materials and established manufacturers, AGP Exteriors delivers siding systems that combine appearance, durability, and reliable performance. Our team is committed to consistent craftsmanship and professional installation across every project.
             </p>
           </div>
 
-          {/* CTA */}
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
             <h3 className="text-2xl font-bold text-[#253252] mb-4">Need a siding bid for your next development?</h3>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">

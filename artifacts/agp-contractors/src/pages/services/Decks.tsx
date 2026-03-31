@@ -24,14 +24,14 @@ export function DecksService() {
           <h1 className="text-4xl md:text-5xl font-black mb-6">Decks, Railings & Screened Porches</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
           <p className="text-xl text-gray-300">
-            Scalable decking solutions for master-planned developments and custom builds.
+            Custom outdoor living spaces built with solid workmanship, clean finishing details, and high-quality materials.
           </p>
         </div>
       </section>
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          
+
           <div className="mb-16 overflow-hidden rounded-2xl shadow-xl" ref={emblaRef}>
             <div className="flex">
               {images.map((src, index) => (
@@ -43,15 +43,28 @@ export function DecksService() {
           </div>
 
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#253252] mb-6">Exceptional Outdoor Living Spaces</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Custom Decking & Outdoor Living Spaces</h2>
             <p>
-              Outdoor living spaces have become a major selling point for modern homebuyers. AGP Contractors builds high-quality, code-compliant decks, custom railings, and fully finished screened porches that add significant value to your homes.
+              At AGP Exteriors, we install custom decking and screened porch systems that extend usable living space outdoors while complementing the architecture of the home. Our team focuses on solid workmanship, clean finishing details, and high-quality materials to ensure every project is both durable and visually refined.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Composite Decking Systems</h3>
             <p>
-              We work with traditional pressure-treated lumber as well as premium composite decking materials like Trex and TimberTech. Our framing techniques ensure robust, long-lasting structures, while our finishing crews deliver clean, visually appealing results. From simple rear entry decks to elaborate multi-level outdoor entertainment areas, we have the capacity and skill to meet your project's demands.
+              We work with a variety of decking materials to meet different design goals and performance needs. This includes composite decking systems from Trex, known for their durability, low maintenance requirements, and long-lasting color. Composite decking offers the appearance of natural wood while resisting rot, fading, and warping — making it a popular choice for long-term outdoor performance.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Railing Systems</h3>
             <p>
-              Because we also handle roofing and siding, incorporating porches and decks into our scope ensures that critical transition points—such as ledger boards and porch roof tie-ins—are properly flashed and integrated into the home's primary weather barrier.
+              In addition to decking, we install a range of railing systems designed to enhance both safety and aesthetics. Options include composite, aluminum, cable, and wood railings, allowing each project to match the style and design of the home while providing dependable performance.
+            </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Screened Porches</h3>
+            <p>
+              Our screened porches are built to create comfortable outdoor spaces that provide shade, airflow, and protection from insects. With proper framing, durable screening systems, and thoughtful integration into the home's exterior, screened porches offer a functional and inviting extension of the living space.
+            </p>
+
+            <p className="mt-6">
+              Whether constructing a new deck, adding a screened porch, or installing modern railing systems, AGP Exteriors focuses on craftsmanship, structural integrity, and a finished product that enhances the overall property.
             </p>
           </div>
 

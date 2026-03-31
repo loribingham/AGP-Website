@@ -24,14 +24,14 @@ export function WindowsService() {
           <h1 className="text-4xl md:text-5xl font-black mb-6">Windows & Doors</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
           <p className="text-xl text-gray-300">
-            Volume installation of energy-efficient windows and doors to keep projects moving.
+            Professional window installation that enhances the appearance, efficiency, and performance of the home.
           </p>
         </div>
       </section>
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          
+
           <div className="mb-16 overflow-hidden rounded-2xl shadow-xl" ref={emblaRef}>
             <div className="flex">
               {images.map((src, index) => (
@@ -43,15 +43,19 @@ export function WindowsService() {
           </div>
 
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#253252] mb-6">Secure, Efficient Installations</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Window Installation</h2>
             <p>
-              Windows and exterior doors are critical components of a home's thermal envelope. Improper installation can lead to costly water intrusion and energy inefficiency. AGP Contractors provides expert window and door installation services for new construction builds.
+              At AGP Exteriors, we provide professional window installation designed to enhance the appearance, efficiency, and performance of the home. Our team focuses on precise installation, proper sealing, and careful integration with the exterior envelope to ensure long-term durability and reliable performance.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Precision Installation Standards</h3>
             <p>
-              Our crews are highly trained in modern flashing and sealing techniques. We ensure every unit is set plumb, level, and square, with comprehensive sill panning and weather barrier integration. Whether you are building production homes with standard vinyl units or custom estates with premium wood-clad architectural windows, our team delivers precision at scale.
+              From standard window installations to larger architectural units, our crews work carefully to ensure each window is installed according to manufacturer specifications. Proper flashing, weatherproofing, and finishing details are prioritized to protect the structure and maintain the integrity of the exterior.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Appearance, Performance & Long-Term Reliability</h3>
             <p>
-              Integrating window and door installation with our siding and roofing services guarantees that all exterior flashing details work together as a cohesive system, dramatically reducing the risk of water damage and warranty calls.
+              Whether part of a new build or an exterior upgrade, AGP Exteriors provides window installations that balance appearance, performance, and long-term reliability. AGP Exteriors is committed to delivering window installations that improve both the functionality and overall design of the home.
             </p>
           </div>
 

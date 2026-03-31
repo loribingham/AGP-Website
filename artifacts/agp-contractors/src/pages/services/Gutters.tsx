@@ -24,14 +24,14 @@ export function GuttersService() {
           <h1 className="text-4xl md:text-5xl font-black mb-6">Gutter Installation</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
           <p className="text-xl text-gray-300">
-            Precision gutter work protecting new builds from foundation to fascia.
+            Professional gutter systems that protect your home from water damage while maintaining a clean, finished look along the roofline.
           </p>
         </div>
       </section>
 
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
-          
+
           <div className="mb-16 overflow-hidden rounded-2xl shadow-xl" ref={emblaRef}>
             <div className="flex">
               {images.map((src, index) => (
@@ -43,15 +43,19 @@ export function GuttersService() {
           </div>
 
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
-            <h2 className="text-3xl font-bold text-[#253252] mb-6">Seamless Water Management</h2>
+            <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Gutter Installation</h2>
             <p>
-              Proper water management is essential for the long-term integrity of any new home. AGP Contractors provides custom seamless gutter installations that seamlessly integrate with our roofing and siding packages.
+              At AGP Exteriors, we provide professional gutter installation designed to protect each home from water damage while maintaining a clean, finished look along the roofline. A properly installed gutter system directs rainwater safely away from the roof, siding, foundation, and landscaping. Our team installs high-quality gutter systems that are built to handle heavy rainfall and perform reliably season after season.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Precision Planning & Installation</h3>
             <p>
-              We fabricate our seamless aluminum gutters directly on the job site to ensure an exact fit for every home. Available in a wide array of colors to match or complement your exterior design choices, our gutters are installed with heavy-duty hidden hangers for maximum durability and a clean aesthetic.
+              We take the time to measure and plan each installation carefully so the gutters are pitched correctly and securely mounted. This ensures water flows efficiently through the system and away from the home, reducing the risk of pooling water, soil erosion, or moisture problems around the foundation. Clean lines, tight seams, and properly placed downspouts are all part of the attention to detail brought to every project.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Durable Materials & Modern Solutions</h3>
             <p>
-              By including gutters in your overall exterior package with AGP, you eliminate the need to schedule an additional specialized trade at the end of the project, streamlining your final punch list and closing process.
+              AGP Exteriors works with durable materials and modern gutter solutions that blend well with the style of the home. Whether gutters are being installed on a new build or replacing an aging system, the goal is to provide a long-lasting installation that improves both the protection and appearance of the property. With dependable workmanship and quality materials, the result is a gutter system built to handle the elements and perform reliably over time.
             </p>
           </div>
 
