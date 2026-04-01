@@ -107,15 +107,15 @@ export function About() {
       </section>
 
       {/* Promise CTA */}
-      <section className="py-24 bg-[#253252] text-center">
+      <section className="py-24 bg-primary text-center">
         <div className="container mx-auto px-4 md:px-6">
           <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
             We show up. We communicate. We deliver.
           </h2>
-          <p className="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+          <p className="text-xl text-white/90 mb-10 max-w-2xl mx-auto">
             Experience the difference of working with a true trade partner. Let's discuss your next development.
           </p>
-          <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-10 text-lg">
+          <Button asChild size="lg" className="bg-[#253252] hover:bg-[#253252]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
             <Link href="/contact">Get in Touch</Link>
           </Button>
         </div>
