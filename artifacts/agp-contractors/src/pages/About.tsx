@@ -13,7 +13,7 @@ export function About() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="flex flex-col md:flex-row min-h-[480px]">
+      <section className="flex flex-col md:flex-row min-h-[480px] border-t-4 border-primary">
         {/* Text panel */}
         <div className="bg-[#253252] flex items-center justify-center md:justify-end md:w-2/5 px-10 py-16 md:py-0">
           <div className="max-w-xs text-center md:text-right">
