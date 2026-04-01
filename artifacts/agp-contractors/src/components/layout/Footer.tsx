@@ -59,19 +59,25 @@ export function Footer() {
             </h3>
             <ul className="flex flex-col gap-4 text-gray-300">
               <li className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary/20 border border-primary/40 shrink-0 mt-0.5">
+                  <Phone className="w-4 h-4 text-primary" />
+                </span>
                 <a href="tel:864-625-3788" className="hover:text-white transition-colors text-lg font-medium tracking-wide">
                   864-625-3788
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary/20 border border-primary/40 shrink-0 mt-0.5">
+                  <Mail className="w-4 h-4 text-primary" />
+                </span>
                 <a href="mailto:agp@agpcontractors.com" className="hover:text-white transition-colors">
                   agp@agpcontractors.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary/20 border border-primary/40 shrink-0 mt-0.5">
+                  <MapPin className="w-4 h-4 text-primary" />
+                </span>
                 <span>
                   3620 Pelham Rd. Suite 5-302<br />
                   Greenville, SC 29615
