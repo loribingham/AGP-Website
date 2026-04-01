@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="bg-[#253252] pt-16 pb-8 border-t-4 border-primary">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-12 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
             <Link href="/" className="inline-flex mb-6" data-testid="link-home-footer">
@@ -33,6 +33,21 @@ export function Footer() {
               <li><Link href="/portfolio" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Portfolio</Link></li>
               <li><Link href="/about" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> About Us</Link></li>
               <li><Link href="/contact" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Contact</Link></li>
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h3 className="text-white font-bold text-lg mb-6 uppercase tracking-wider relative inline-block">
+              Services
+              <span className="absolute -bottom-2 left-0 w-1/2 h-1 bg-primary"></span>
+            </h3>
+            <ul className="flex flex-col gap-3">
+              <li><Link href="/services/siding" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Siding</Link></li>
+              <li><Link href="/services/roofing" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Roofing</Link></li>
+              <li><Link href="/services/gutters" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Gutters</Link></li>
+              <li><Link href="/services/windows" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Windows & Doors</Link></li>
+              <li><Link href="/services/decks" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Decks & Porches</Link></li>
             </ul>
           </div>
 
