@@ -79,7 +79,7 @@ export function Footer() {
               </li>
               <li className="pt-2">
                 <a 
-                  href="https://www.facebook.com/agpexteriors/" 
+                  href="https://www.facebook.com/agpexteriors" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-primary text-white transition-all duration-300"

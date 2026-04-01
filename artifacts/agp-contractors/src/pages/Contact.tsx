@@ -213,7 +213,7 @@ export function Contact() {
                   <div className="pt-4 border-t border-white/10">
                     <p className="text-sm text-gray-400 font-medium mb-4">Follow Us</p>
                     <a 
-                      href="https://www.facebook.com/agpexteriors/" 
+                      href="https://www.facebook.com/agpexteriors" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-3 text-white hover:text-primary transition-colors font-medium"
