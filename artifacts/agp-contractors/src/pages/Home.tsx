@@ -36,9 +36,6 @@ export function Home() {
             transition={{ duration: 0.8 }}
             className="max-w-4xl"
           >
-            <p className="text-sm font-bold tracking-widest uppercase text-white mb-6">
-              AGP Contractors
-            </p>
             <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight drop-shadow-lg">
               Your Exterior <span className="text-primary">Solutions</span> Partner
             </h1>
