@@ -61,7 +61,7 @@ export function Header() {
               </div>
             </div>
 
-            <Link href="/about" className="text-white hover:text-gray-300 transition-colors font-medium">About Us</Link>
+            <Link href="/about" className="text-white hover:text-gray-300 transition-colors font-medium">About</Link>
             <Link href="/portfolio" className="text-white hover:text-gray-300 transition-colors font-medium">Portfolio</Link>
             <Link href="/contact" className="text-white hover:text-gray-300 transition-colors font-medium">Contact</Link>
           </nav>
@@ -101,7 +101,7 @@ export function Header() {
               <Link href="/services/decks" className="text-white font-medium">Decks & Porches</Link>
             </div>
           </div>
-          <Link href="/about" className="text-white font-medium">About Us</Link>
+          <Link href="/about" className="text-white font-medium">About</Link>
           <Link href="/portfolio" className="text-white font-medium">Portfolio</Link>
           <Link href="/contact" className="text-white font-medium">Contact</Link>
 

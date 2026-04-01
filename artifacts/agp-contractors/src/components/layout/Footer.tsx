@@ -31,7 +31,7 @@ export function Footer() {
               <li><Link href="/" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Home</Link></li>
               <li><Link href="/services/siding" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Services</Link></li>
               <li><Link href="/portfolio" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Portfolio</Link></li>
-              <li><Link href="/about" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> About Us</Link></li>
+              <li><Link href="/about" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> About</Link></li>
               <li><Link href="/contact" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Contact</Link></li>
             </ul>
           </div>
