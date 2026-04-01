@@ -13,19 +13,21 @@ export function About() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img 
-            src="/images/about-hero.jpg" 
-            alt="AGP Contractors Team" 
-            className="w-full h-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
+      <section className="flex flex-col md:flex-row min-h-[480px]">
+        {/* Text panel */}
+        <div className="bg-[#253252] flex items-center justify-center md:justify-end md:w-2/5 px-10 py-16 md:py-0">
+          <div className="max-w-xs text-center md:text-right">
+            <h1 className="text-5xl md:text-6xl font-black text-white mb-5 leading-tight">Our Story</h1>
+            <div className="w-20 h-1.5 bg-primary rounded-full mx-auto md:ml-auto md:mr-0" />
+          </div>
         </div>
-        
-        <div className="container mx-auto px-4 relative z-10 text-center">
-          <h1 className="text-5xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">Our Story</h1>
-          <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
+        {/* Photo panel */}
+        <div className="md:w-3/5 h-72 md:h-auto overflow-hidden">
+          <img
+            src="/images/about-hero.jpg"
+            alt="AGP Contractors Team"
+            className="w-full h-full object-cover object-top"
+          />
         </div>
       </section>
 
