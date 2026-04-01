@@ -13,21 +13,18 @@ export function About() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="relative h-[500px] overflow-hidden">
-        <img
-          src="/images/about-hero.jpg"
-          alt="AGP Contractors Team"
-          className="absolute inset-0 w-full h-full object-cover object-top"
-        />
-        {/* Gradient: opaque navy left → transparent right */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#253252] via-[#253252]/75 to-[#253252]/10" />
-        <div className="absolute inset-0 flex items-center">
-          <div className="container mx-auto px-10 md:px-16">
-            <div className="max-w-sm">
-              <h1 className="text-5xl md:text-6xl font-black text-white mb-5 leading-tight drop-shadow-sm">Our Story</h1>
-              <div className="w-20 h-1.5 bg-primary rounded-full" />
-            </div>
-          </div>
+      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/images/about-hero.jpg"
+            alt="AGP Contractors Team"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
+        </div>
+        <div className="container mx-auto px-4 relative z-10 text-center">
+          <h1 className="text-5xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">Our Story</h1>
+          <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
         </div>
       </section>
 
