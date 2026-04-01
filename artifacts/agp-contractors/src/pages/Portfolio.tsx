@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Layout } from "@/components/layout/Layout";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
-import { ZoomIn } from "lucide-react";
+import { ZoomIn, X } from "lucide-react";
 
 export function Portfolio() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -91,7 +91,7 @@ export function Portfolio() {
       </div>
 
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
-        <DialogContent className="max-w-5xl w-[95vw] p-1 bg-black border-none rounded-none shadow-2xl">
+        <DialogContent className="max-w-5xl w-[95vw] p-1 bg-black border-none rounded-none shadow-2xl [&>button]:hidden">
           {selectedImage && (
             <div className="relative w-full h-auto max-h-[85vh] flex items-center justify-center overflow-hidden">
               <img 
@@ -99,6 +99,13 @@ export function Portfolio() {
                 alt="Enlarged project view" 
                 className="max-w-full max-h-[85vh] object-contain"
               />
+              <button
+                onClick={() => setSelectedImage(null)}
+                className="absolute top-3 right-3 z-50 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-gray-100 transition-colors"
+                aria-label="Close"
+              >
+                <X className="w-5 h-5 text-gray-900" strokeWidth={2.5} />
+              </button>
             </div>
           )}
         </DialogContent>
