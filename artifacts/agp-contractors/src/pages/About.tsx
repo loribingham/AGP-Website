@@ -13,21 +13,21 @@ export function About() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="flex flex-col md:flex-row min-h-[480px] border-t-4 border-primary">
-        {/* Text panel */}
-        <div className="bg-[#253252] flex items-center justify-center md:justify-end md:w-2/5 px-10 py-16 md:py-0">
-          <div className="max-w-xs text-center md:text-right">
-            <h1 className="text-5xl md:text-6xl font-black text-white mb-5 leading-tight">Our Story</h1>
-            <div className="w-20 h-1.5 bg-primary rounded-full mx-auto md:ml-auto md:mr-0" />
+      <section className="relative h-[500px] overflow-hidden">
+        <img
+          src="/images/about-hero.jpg"
+          alt="AGP Contractors Team"
+          className="absolute inset-0 w-full h-full object-cover object-top"
+        />
+        {/* Gradient: opaque navy left → transparent right */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#253252] via-[#253252]/75 to-[#253252]/10" />
+        <div className="absolute inset-0 flex items-center">
+          <div className="container mx-auto px-10 md:px-16">
+            <div className="max-w-sm">
+              <h1 className="text-5xl md:text-6xl font-black text-white mb-5 leading-tight drop-shadow-sm">Our Story</h1>
+              <div className="w-20 h-1.5 bg-primary rounded-full" />
+            </div>
           </div>
-        </div>
-        {/* Photo panel */}
-        <div className="md:w-3/5 h-72 md:h-auto overflow-hidden">
-          <img
-            src="/images/about-hero.jpg"
-            alt="AGP Contractors Team"
-            className="w-full h-full object-cover object-top"
-          />
         </div>
       </section>
 
