@@ -11,6 +11,10 @@ import { About } from "@/pages/About";
 import { Contact } from "@/pages/Contact";
 import { Portfolio } from "@/pages/Portfolio";
 
+// Legal Pages
+import { PrivacyPolicy } from "@/pages/PrivacyPolicy";
+import { TermsOfService } from "@/pages/TermsOfService";
+
 // Service Pages
 import { SidingService } from "@/pages/services/Siding";
 import { RoofingService } from "@/pages/services/Roofing";
@@ -34,6 +38,10 @@ function Router() {
       <Route path="/services/gutters" component={GuttersService} />
       <Route path="/services/windows" component={WindowsService} />
       <Route path="/services/decks" component={DecksService} />
+
+      {/* Legal */}
+      <Route path="/privacy-policy" component={PrivacyPolicy} />
+      <Route path="/terms-of-service" component={TermsOfService} />
       
       <Route component={NotFound} />
     </Switch>
