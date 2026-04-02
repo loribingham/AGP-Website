@@ -42,6 +42,7 @@ export function Header() {
         {/* Desktop Nav + CTA */}
         <div className="hidden md:flex items-center gap-8">
           <nav className="flex items-center gap-8">
+            <Link href="/" className="text-white hover:text-gray-300 transition-colors font-medium">Home</Link>
             <div
               className="relative group"
               onMouseEnter={() => setServicesOpen(true)}
@@ -95,6 +96,7 @@ export function Header() {
         }`}
       >
         <nav className="flex flex-col gap-6 text-xl">
+          <Link href="/" className="text-white font-medium" onClick={() => setMobileMenuOpen(false)}>Home</Link>
           <div className="border-b border-white/10 pb-4">
             <div className="text-white/70 text-sm mb-4 font-semibold uppercase tracking-wider">Services</div>
             <div className="flex flex-col gap-4 pl-4 border-l border-white/20">
