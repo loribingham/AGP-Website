@@ -78,7 +78,7 @@ export function About() {
         </div>
       </section>
 
-      {/* Team Placeholder Section */}
+      {/* Leadership Team Section */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
@@ -86,25 +86,73 @@ export function About() {
             <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
           </div>
 
+          {/* Top leadership row */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+            <TeamCard
+              initials="MC"
+              name="Mike Cloys"
+              title="Owner & Founder"
+              bio="With 25+ years in construction and 150+ homes built for a Greenville builder, Mike founded AGP Contractors in 2012 with a focus on siding and a people-first philosophy. He is deeply committed to helping employees and trade partners build the lives they want while delivering exceptional quality on every project."
+            />
+            <TeamCard
+              initials="LB"
+              name="Lori Bingham"
+              title="Chief Operating Officer"
+              bio="With 10+ years in operations across construction, mitigation, and real estate, Lori specializes in organization, processes, and building a strong team culture. She is known for her tenacity and leadership — bringing high-producing teams together and heading them in the same direction."
+            />
+            <TeamCard
+              initials="NB"
+              name="Nicholas Brake"
+              title="General Manager"
+              bio="A U.S. Army Staff Sergeant veteran with 10+ years in construction, Nick leads day-to-day operations with a people-first approach and a sharp eye for quality. He is known for clear communication, strong personnel management, and ensuring every customer receives exceptional care."
+            />
+          </div>
+
+          {/* Rest of team */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[1, 2, 3, 4].map((i) => (
-              <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow">
-                <CardContent className="p-8 text-center">
-                  <div className="w-24 h-24 bg-[#253252] text-white rounded-full mx-auto flex items-center justify-center text-2xl font-bold mb-6">
-                    TM
-                  </div>
-                  <h3 className="text-xl font-bold text-[#253252] mb-1">Team Member</h3>
-                  <p className="text-primary font-medium text-sm uppercase tracking-wider mb-4">Title Position</p>
-                  <p className="text-muted-foreground text-sm">
-                    Bringing years of expertise in construction management and builder relations to ensure project success.
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
+            <TeamCard
+              initials="CW"
+              name="Chuck Wagner"
+              title="Estimator"
+              bio="With 40+ years in the trades — spanning installation, engineering, sales, project management, and senior leadership — Chuck brings unmatched depth to estimating and process development. He is known for attention to detail, strong communication, and a passion for lasting client relationships."
+            />
+            <TeamCard
+              initials="JB"
+              name="James Boyes"
+              title="Accountant"
+              bio="James brings 25+ years across banking, manufacturing, and service industries, with credentials including an MBA, MST, and Enrolled Agent certification. He is known for precision, strong attention to detail, and delivering reliable financials that leadership can confidently act on."
+            />
+            <TeamCard
+              initials="AC"
+              name="Austin Cloys"
+              title="Project Manager"
+              bio="Austin specializes in project coordination and quality control on custom and semi-custom residential builds. He is known for leadership, adaptability, and integrity — taking pride in supporting the team and delivering a great client experience from start to finish."
+            />
+            <TeamCard
+              initials="CS"
+              name="Cristina Sobrenilla"
+              title="Administrative Assistant"
+              bio="Cristina supports marketing, lead generation, customer service, and automation-driven workflows with 6+ years of experience. She is known for being resourceful, detail-oriented, and proactive — ensuring every customer interaction reflects AGP's commitment to reliability and satisfaction."
+            />
           </div>
         </div>
       </section>
     </Layout>
+  );
+}
+
+function TeamCard({ initials, name, title, bio }: { initials: string; name: string; title: string; bio: string }) {
+  return (
+    <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full">
+      <CardContent className="p-8 text-center flex flex-col items-center">
+        <div className="w-20 h-20 bg-[#253252] text-white rounded-full flex items-center justify-center text-xl font-black mb-5 shrink-0">
+          {initials}
+        </div>
+        <h3 className="text-lg font-bold text-[#253252] mb-1">{name}</h3>
+        <p className="text-primary font-semibold text-xs uppercase tracking-wider mb-4">{title}</p>
+        <p className="text-muted-foreground text-sm leading-relaxed">{bio}</p>
+      </CardContent>
+    </Card>
   );
 }
 
