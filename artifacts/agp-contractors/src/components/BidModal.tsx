@@ -73,7 +73,7 @@ export function BidModal() {
 
   return (
     <Dialog open={isOpen} onOpenChange={handleOpenChange}>
-      <DialogContent className="max-w-2xl w-[95vw] max-h-[92vh] overflow-y-auto p-0">
+      <DialogContent className="max-w-2xl w-[95vw] max-h-[92vh] overflow-y-auto p-0 [&>button]:text-white [&>button]:opacity-100 [&>button:hover]:text-gray-300">
         <div className="bg-[#253252] px-8 py-6 rounded-t-lg">
           <DialogHeader>
             <DialogTitle className="text-white text-2xl font-black">Request a Bid</DialogTitle>
