@@ -100,7 +100,7 @@ export function About() {
               name="Lori Bingham"
               title="Chief Operating Officer"
               photo="/images/team-lori-bingham.jpg"
-              bio="With 10+ years in operations across construction, mitigation, and real estate, Lori specializes in organization, processes, and building a strong team culture. She is known for her tenacity and leadership — bringing high-producing teams together and heading them in the same direction."
+              bio="With 15+ years in operations across construction, mitigation, and real estate, Lori specializes in organization, processes, and building a strong team culture. She is known for her tenacity and leadership — bringing high-producing teams together and heading them in the same direction."
             />
             <TeamCard
               initials="NB"
