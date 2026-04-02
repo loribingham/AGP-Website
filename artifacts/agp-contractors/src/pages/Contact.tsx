@@ -139,7 +139,7 @@ export function Contact() {
                   <Textarea 
                     id="message" 
                     name="message" 
-                    placeholder="Tell us about your upcoming projects..." 
+                    placeholder="How can we help you?" 
                     className="min-h-[150px] bg-gray-50" 
                   />
                 </div>
