@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import useEmblaCarousel from "embla-carousel-react";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,11 @@ import { ChevronRight } from "lucide-react";
 export function SidingService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
-  useEffect(() => {
-    document.title = "Premium Siding Solutions | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Siding Contractor Greenville SC | Hardie Board & Vinyl | AGP Contractors",
+    description: "Expert siding installation in Greenville, SC — fiber cement (Hardie board), vinyl, Trespa, and CertainTeed. AGP Contractors delivers precision installs for home builders across the Carolinas.",
+    canonical: "/services/siding",
+  });
 
   const images = [
     "/images/siding-1.png",

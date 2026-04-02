@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import useEmblaCarousel from "embla-carousel-react";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,11 @@ import { ChevronRight } from "lucide-react";
 export function RoofingService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
-  useEffect(() => {
-    document.title = "Roofing Systems | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Roofing Contractor Greenville SC | AGP Contractors",
+    description: "Professional residential roofing installation in Greenville, SC. AGP Contractors installs asphalt shingle and architectural roofing systems for production and custom home builders across the Carolinas.",
+    canonical: "/services/roofing",
+  });
 
   const images = [
     "/images/roofing-1.png",

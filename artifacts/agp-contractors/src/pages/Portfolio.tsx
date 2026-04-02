@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useMeta } from "@/lib/useMeta";
+import { useState } from "react";
 import { Layout } from "@/components/layout/Layout";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
@@ -7,9 +8,11 @@ import { ZoomIn, X } from "lucide-react";
 export function Portfolio() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
-  useEffect(() => {
-    document.title = "Our Work | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Project Portfolio | Exterior Contractor Greenville SC | AGP Contractors",
+    description: "Browse completed roofing, siding, decking, gutter, and window projects by AGP Contractors — serving production and custom home builders across Greenville, SC and the Carolinas.",
+    canonical: "/portfolio",
+  });
 
   const categories = [
     { id: "all", label: "All Projects" },

@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import useEmblaCarousel from "embla-carousel-react";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,11 @@ import { ChevronRight } from "lucide-react";
 export function GuttersService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
-  useEffect(() => {
-    document.title = "Gutter Installation | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Gutter Installation Greenville SC | AGP Contractors",
+    description: "Seamless gutter installation and gutter system replacement in Greenville, SC and Upstate South Carolina. AGP Contractors protects new homes with clean, properly pitched gutter systems.",
+    canonical: "/services/gutters",
+  });
 
   const images = [
     "/images/gutters-1.png",

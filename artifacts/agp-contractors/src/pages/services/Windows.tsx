@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import useEmblaCarousel from "embla-carousel-react";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,11 @@ import { ChevronRight } from "lucide-react";
 export function WindowsService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
-  useEffect(() => {
-    document.title = "Windows & Doors | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Window Installation Greenville SC | AGP Contractors",
+    description: "Professional window and door installation in Greenville, SC. AGP Contractors installs energy-efficient windows and exterior doors for production and custom home builders across the Carolinas.",
+    canonical: "/services/windows",
+  });
 
   const images = [
     "/images/windows-1.png",

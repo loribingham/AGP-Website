@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import useEmblaCarousel from "embla-carousel-react";
 import { Button } from "@/components/ui/button";
@@ -8,9 +8,11 @@ import { ChevronRight } from "lucide-react";
 export function DecksService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
-  useEffect(() => {
-    document.title = "Decks, Railings & Screened Porches | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Deck Builder Greenville SC | Screened Porches & Railings | AGP Contractors",
+    description: "Custom deck building, screened porches, and railing installation in Greenville, SC. AGP Contractors builds outdoor living spaces for production and custom home builders across the Carolinas.",
+    canonical: "/services/decks",
+  });
 
   const images = [
     "/images/decks-1.png",

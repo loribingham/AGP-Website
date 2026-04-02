@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import { Shield, Target, Users, HeartHandshake, type LucideIcon } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
@@ -6,9 +6,11 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 
 export function About() {
-  useEffect(() => {
-    document.title = "About Us | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "About AGP Contractors | Exterior Construction Partner Greenville SC",
+    description: "Founded to solve the biggest pain points in builder-trade relationships, AGP Contractors delivers comprehensive exterior packages — roofing, siding, decks, gutters & windows — across the Carolinas.",
+    canonical: "/about",
+  });
 
   return (
     <Layout>

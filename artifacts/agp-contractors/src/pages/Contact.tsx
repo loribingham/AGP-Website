@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -13,9 +14,11 @@ export function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
 
-  useEffect(() => {
-    document.title = "Contact Us | AGP Contractors";
-  }, []);
+  useMeta({
+    title: "Request a Bid | AGP Contractors Greenville SC",
+    description: "Contact AGP Contractors to discuss your upcoming builds and request a competitive bid. Serving production and custom home builders across Greenville, SC and the Carolinas.",
+    canonical: "/contact",
+  });
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
