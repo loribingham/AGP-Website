@@ -29,6 +29,7 @@ export function Portfolio() {
     { id: 3, category: "siding", src: "/images/portfolio-siding-3.jpg", alt: "Natural wood lap siding corner detail" },
     { id: 4, category: "siding", src: "/images/portfolio-siding-4.jpg", alt: "Cedar siding soffit and timber-frame entry" },
     { id: 5, category: "siding", src: "/images/portfolio-siding-5.jpg", alt: "Mixed siding — wood, board & batten, and stone" },
+    { id: 6, category: "siding", src: "/images/portfolio-siding-6.jpg", alt: "Natural wood lap siding in warm sunlight — close detail" },
   ];
 
   return (
