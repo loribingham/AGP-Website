@@ -92,6 +92,7 @@ export function About() {
               initials="MC"
               name="Mike Cloys"
               title="Owner & Founder"
+              photo="/images/team-mike-cloys.jpg"
               bio="With 25+ years in construction and 150+ homes built for a Greenville builder, Mike founded AGP Contractors in 2012 with a focus on siding and a people-first philosophy. He is deeply committed to helping employees and trade partners build the lives they want while delivering exceptional quality on every project."
             />
             <TeamCard
@@ -141,13 +142,21 @@ export function About() {
   );
 }
 
-function TeamCard({ initials, name, title, bio }: { initials: string; name: string; title: string; bio: string }) {
+function TeamCard({ initials, name, title, bio, photo }: { initials: string; name: string; title: string; bio: string; photo?: string }) {
   return (
     <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full">
       <CardContent className="p-8 text-center flex flex-col items-center">
-        <div className="w-20 h-20 bg-[#253252] text-white rounded-full flex items-center justify-center text-xl font-black mb-5 shrink-0">
-          {initials}
-        </div>
+        {photo ? (
+          <img
+            src={photo}
+            alt={name}
+            className="w-24 h-24 rounded-full object-cover object-top mb-5 shrink-0 shadow-md"
+          />
+        ) : (
+          <div className="w-20 h-20 bg-[#253252] text-white rounded-full flex items-center justify-center text-xl font-black mb-5 shrink-0">
+            {initials}
+          </div>
+        )}
         <h3 className="text-lg font-bold text-[#253252] mb-1">{name}</h3>
         <p className="text-primary font-semibold text-xs uppercase tracking-wider mb-4">{title}</p>
         <p className="text-muted-foreground text-sm leading-relaxed">{bio}</p>
