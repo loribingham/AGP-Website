@@ -23,18 +23,12 @@ export function Portfolio() {
     { id: "decks", label: "Decks" },
   ];
 
-  // NOTE: Real project photos will be added here. Currently using generated placeholders.
   const projects = [
-    { id: 1, category: "siding", src: "/images/portfolio-siding-1.png", alt: "Siding project 1" },
-    { id: 2, category: "siding", src: "/images/portfolio-siding-2.png", alt: "Siding project 2" },
-    { id: 3, category: "roofing", src: "/images/portfolio-roofing-1.png", alt: "Roofing project 1" },
-    { id: 4, category: "roofing", src: "/images/portfolio-roofing-1.png", alt: "Roofing project 2" },
-    { id: 5, category: "gutters", src: "/images/portfolio-gutters-1.png", alt: "Gutters project 1" },
-    { id: 6, category: "gutters", src: "/images/portfolio-gutters-1.png", alt: "Gutters project 2" },
-    { id: 7, category: "windows", src: "/images/portfolio-windows-1.png", alt: "Windows project 1" },
-    { id: 8, category: "windows", src: "/images/portfolio-windows-1.png", alt: "Windows project 2" },
-    { id: 9, category: "decks", src: "/images/portfolio-decks-1.png", alt: "Decks project 1" },
-    { id: 10, category: "decks", src: "/images/portfolio-decks-1.png", alt: "Decks project 2" },
+    { id: 1, category: "siding", src: "/images/portfolio-siding-1.jpg", alt: "Cedar siding and stone — full exterior view" },
+    { id: 2, category: "siding", src: "/images/portfolio-siding-2.jpg", alt: "Board & batten siding detail with dormer and garage" },
+    { id: 3, category: "siding", src: "/images/portfolio-siding-3.jpg", alt: "Natural wood lap siding corner detail" },
+    { id: 4, category: "siding", src: "/images/portfolio-siding-4.jpg", alt: "Cedar siding soffit and timber-frame entry" },
+    { id: 5, category: "siding", src: "/images/portfolio-siding-5.jpg", alt: "Mixed siding — wood, board & batten, and stone" },
   ];
 
   return (
