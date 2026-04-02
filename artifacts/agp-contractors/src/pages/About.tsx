@@ -105,6 +105,7 @@ export function About() {
               initials="NB"
               name="Nicholas Brake"
               title="General Manager"
+              photo="/images/team-nicholas-brake.jpg"
               bio="A U.S. Army Staff Sergeant veteran with 10+ years in construction, Nick leads day-to-day operations with a people-first approach and a sharp eye for quality. He is known for clear communication, strong personnel management, and ensuring every customer receives exceptional care."
             />
           </div>
