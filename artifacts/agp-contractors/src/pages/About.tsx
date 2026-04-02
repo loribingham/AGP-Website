@@ -113,18 +113,21 @@ export function About() {
           {/* Rest of team */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <TeamCard
+              square
               initials="CW"
               name="Chuck Wagner"
               title="Estimator"
               bio="With 40+ years in the trades — spanning installation, engineering, sales, project management, and senior leadership — Chuck brings unmatched depth to estimating and process development. He is known for attention to detail, strong communication, and a passion for lasting client relationships."
             />
             <TeamCard
+              square
               initials="JB"
               name="James Boyes"
               title="Accountant"
               bio="James brings 25+ years across banking, manufacturing, and service industries, with credentials including an MBA, MST, and Enrolled Agent certification. He is known for precision, strong attention to detail, and delivering reliable financials that leadership can confidently act on."
             />
             <TeamCard
+              square
               initials="AC"
               name="Austin Cloys"
               title="Project Manager"
@@ -132,6 +135,7 @@ export function About() {
               bio="Austin specializes in project coordination and quality control on custom and semi-custom residential builds. He is known for leadership, adaptability, and integrity — taking pride in supporting the team and delivering a great client experience from start to finish."
             />
             <TeamCard
+              square
               initials="CS"
               name="Cristina Sobrenilla"
               title="Administrative Assistant"
@@ -144,7 +148,9 @@ export function About() {
   );
 }
 
-function TeamCard({ initials, name, title, bio, photo }: { initials: string; name: string; title: string; bio: string; photo?: string }) {
+function TeamCard({ initials, name, title, bio, photo, square }: { initials: string; name: string; title: string; bio: string; photo?: string; square?: boolean }) {
+  const imgClass = square ? "w-full aspect-square object-cover object-top" : "w-full h-96 object-cover object-top";
+  const placeholderClass = square ? "w-full aspect-square bg-[#253252] flex items-center justify-center" : "w-full h-96 bg-[#253252] flex items-center justify-center";
   return (
     <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full overflow-hidden">
       {/* Photo / placeholder */}
@@ -152,10 +158,10 @@ function TeamCard({ initials, name, title, bio, photo }: { initials: string; nam
         <img
           src={photo}
           alt={name}
-          className="w-full h-96 object-cover object-top"
+          className={imgClass}
         />
       ) : (
-        <div className="w-full h-96 bg-[#253252] flex items-center justify-center">
+        <div className={placeholderClass}>
           <span className="text-4xl font-black text-white/30">{initials}</span>
         </div>
       )}
