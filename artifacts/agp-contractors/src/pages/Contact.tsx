@@ -59,7 +59,7 @@ export function Contact() {
 
   return (
     <Layout>
-      <div className="bg-[#253252] text-white py-20 px-4">
+      <div className="bg-[#354878] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Contact Us</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
@@ -157,7 +157,7 @@ export function Contact() {
 
             {/* Info Column */}
             <div className="lg:col-span-2 space-y-8">
-              <div className="bg-[#253252] p-8 rounded-2xl text-white shadow-xl">
+              <div className="bg-[#354878] p-8 rounded-2xl text-white shadow-xl">
                 <h3 className="text-2xl font-bold mb-8 flex items-center gap-2">
                   Contact Information
                 </h3>

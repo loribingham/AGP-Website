@@ -153,7 +153,7 @@ export function About() {
 
 function TeamCard({ initials, name, title, bio, photo, square }: { initials: string; name: string; title: string; bio: string; photo?: string; square?: boolean }) {
   const imgClass = square ? "w-full aspect-square object-cover object-top" : "w-full h-96 object-cover object-top";
-  const placeholderClass = square ? "w-full aspect-square bg-[#253252] flex items-center justify-center" : "w-full h-96 bg-[#253252] flex items-center justify-center";
+  const placeholderClass = square ? "w-full aspect-square bg-[#354878] flex items-center justify-center" : "w-full h-96 bg-[#354878] flex items-center justify-center";
   return (
     <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full overflow-hidden">
       {/* Photo / placeholder */}

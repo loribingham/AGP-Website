@@ -108,7 +108,7 @@ export function Home() {
       </section>
 
       {/* 3. Why Partner With Us */}
-      <section className="py-24 bg-[#253252] overflow-hidden">
+      <section className="py-24 bg-[#354878] overflow-hidden">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div 

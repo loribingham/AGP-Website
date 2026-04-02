@@ -8,7 +8,7 @@ export function TermsOfService() {
 
   return (
     <Layout>
-      <section className="bg-[#253252] text-white py-20 px-4">
+      <section className="bg-[#354878] text-white py-20 px-4">
         <div className="container mx-auto text-center max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-black mb-6">Terms of Service</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
