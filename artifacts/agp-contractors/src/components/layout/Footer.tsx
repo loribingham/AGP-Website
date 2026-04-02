@@ -17,7 +17,7 @@ export function Footer() {
               />
             </Link>
             <p className="text-gray-300 text-sm leading-relaxed max-w-xs">
-              Your trusted trade partner for comprehensive exterior construction packages — nationwide. We save builders time and money.
+              Your trusted trade partner for comprehensive exterior construction packages across the Carolinas. We save builders time and money.
             </p>
             <a
               href="https://www.bbb.org/us/sc/greenville/profile/gutters/agp-contractors-llc-0673-90007129"

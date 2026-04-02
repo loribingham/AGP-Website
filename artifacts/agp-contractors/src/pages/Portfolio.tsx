@@ -10,7 +10,7 @@ export function Portfolio() {
 
   useMeta({
     title: "Project Portfolio | New Construction Exterior Work | AGP Contractors",
-    description: "Browse completed roofing, siding, decking, gutter, and window projects by AGP Contractors — delivering exterior packages for production and custom home builders nationwide.",
+    description: "Browse completed roofing, siding, decking, gutter, and window projects by AGP Contractors — delivering exterior packages for production and custom home builders across the Carolinas.",
     canonical: "/portfolio",
   });
 
@@ -46,7 +46,7 @@ export function Portfolio() {
           <h1 className="text-5xl font-black mb-6">Our Work</h1>
           <div className="w-20 h-1.5 bg-primary mx-auto mb-6 rounded-full" />
           <p className="text-xl text-gray-300">
-            Browse our portfolio of completed projects for top builders across the country. 
+            Browse our portfolio of completed projects for top builders across the Carolinas. 
           </p>
         </div>
       </div>

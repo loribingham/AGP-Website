@@ -16,7 +16,7 @@ export function Contact() {
 
   useMeta({
     title: "Request a Bid | AGP Contractors",
-    description: "Contact AGP Contractors to discuss your upcoming builds and request a competitive bid. Serving production and custom home builders nationwide.",
+    description: "Contact AGP Contractors to discuss your upcoming builds and request a competitive bid. Serving production and custom home builders across the Carolinas.",
     canonical: "/contact",
   });
 
