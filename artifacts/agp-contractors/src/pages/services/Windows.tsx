@@ -54,6 +54,9 @@ export function WindowsService() {
             <p>
               From standard window installations to larger architectural units, our crews work carefully to ensure each window is installed according to manufacturer specifications. Proper flashing, weatherproofing, and finishing details are prioritized to protect the structure and maintain the integrity of the exterior.
             </p>
+            <p className="mt-6">
+              By managing the full exterior scope, we eliminate the disconnect between trades. Flashing details are integrated across roofing, siding, windows, and trim—resulting in tighter transitions, better water management, and fewer long-term issues.
+            </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Appearance, Performance & Long-Term Reliability</h3>
             <p>

@@ -75,6 +75,11 @@ export function SidingService() {
             <p className="mt-6">
               By working with proven materials and established manufacturers, AGP Contractors delivers siding systems that combine appearance, durability, and reliable performance. Our team is committed to consistent craftsmanship and professional installation across every project.
             </p>
+
+            <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Integrated Flashing & Water Management</h3>
+            <p>
+              By managing the full exterior scope, we eliminate the disconnect between trades. Flashing details are integrated across roofing, siding, windows, and trim—resulting in tighter transitions, better water management, and fewer long-term issues.
+            </p>
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">

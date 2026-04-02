@@ -33,7 +33,7 @@ export function About() {
         <div className="container mx-auto px-4 md:px-6 max-w-4xl">
           <div className="prose prose-lg md:prose-xl mx-auto text-muted-foreground">
             <p className="text-2xl text-[#253252] font-medium leading-relaxed mb-8 border-l-4 border-primary pl-6">
-              AGP Contractors is a premier exterior construction partner serving high-end production, semi-custom, and custom home builders in Upstate SC and Western NC.
+              AGP Contractors is a trusted exterior construction partner with over a decade of experience serving production, semi-custom, and custom home builders in Upstate SC and Western NC.
             </p>
             <p className="mb-6">
               Founded on the belief that builder-trade relationships should be partnerships, not just transactions, we built our company to solve the biggest headaches in residential construction: communication gaps, scheduling delays, and inconsistent quality across multiple trades.

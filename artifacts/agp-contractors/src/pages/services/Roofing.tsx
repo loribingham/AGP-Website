@@ -67,6 +67,9 @@ export function RoofingService() {
             <p>
               Each roofing installation is completed with a focus on proper ventilation, flashing, and full system integration to ensure the entire roofing assembly performs as intended. From new construction projects to full roof replacements, AGP Contractors delivers roofing solutions designed to protect the structure while enhancing the overall appearance of the home.
             </p>
+            <p className="mt-6">
+              By managing the full exterior scope, we eliminate the disconnect between trades. Flashing details are integrated across roofing, siding, windows, and trim—resulting in tighter transitions, better water management, and fewer long-term issues.
+            </p>
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
