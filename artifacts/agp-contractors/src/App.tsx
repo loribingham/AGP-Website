@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { BidModalProvider } from "@/contexts/BidModalContext";
 import { BidModal } from "@/components/BidModal";
+import { ChatWidget } from "@/components/ChatWidget";
 
 // Pages
 import NotFound from "@/pages/not-found";
@@ -59,6 +60,7 @@ function App() {
             <Router />
           </WouterRouter>
           <BidModal />
+          <ChatWidget />
           <Toaster />
         </BidModalProvider>
       </TooltipProvider>
