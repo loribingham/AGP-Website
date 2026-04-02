@@ -31,7 +31,13 @@ export function Portfolio() {
     { id: 5, category: "siding", src: "/images/portfolio-siding-5.jpg", alt: "Mixed siding — wood, board & batten, and stone" },
     { id: 6, category: "siding", src: "/images/portfolio-siding-6.jpg", alt: "Natural wood lap siding in warm sunlight — close detail" },
     { id: 7, category: "roofing", src: "/images/portfolio-roofing-1.jpg", alt: "Architectural shingle roofing with timber-frame gable detail" },
+    { id: 8, category: "siding", src: "/images/portfolio-siding-7.jpg", alt: "Brick and board & batten siding — front elevation" },
+    { id: 9, category: "siding", src: "/images/portfolio-siding-8.jpg", alt: "Brick exterior with mixed siding — corner elevation" },
+    { id: 10, category: "siding", src: "/images/portfolio-siding-9.jpg", alt: "White lap siding with brick — rear elevation under construction" },
   ];
+
+  const getFilteredProjects = (catId: string) =>
+    projects.filter((p) => catId === "all" || p.category === catId);
 
   return (
     <Layout>
@@ -61,31 +67,44 @@ export function Portfolio() {
             </TabsList>
           </div>
 
-          {categories.map((cat) => (
-            <TabsContent key={cat.id} value={cat.id} className="mt-0">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {projects
-                  .filter((p) => cat.id === "all" || p.category === cat.id)
-                  .map((project) => (
-                    <div 
-                      key={project.id} 
-                      className="group relative aspect-[4/3] overflow-hidden rounded-xl bg-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all"
-                      onClick={() => setSelectedImage(project.src)}
-                    >
-                      <img 
-                        src={project.src} 
-                        alt={project.alt} 
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                        loading="lazy"
-                      />
-                      <div className="absolute inset-0 bg-[#253252]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                        <ZoomIn className="text-white w-10 h-10 transform scale-50 group-hover:scale-100 transition-transform duration-300" />
-                      </div>
+          {categories.map((cat) => {
+            const filtered = getFilteredProjects(cat.id);
+            return (
+              <TabsContent key={cat.id} value={cat.id} className="mt-0">
+                {filtered.length === 0 ? (
+                  <div className="flex flex-col items-center justify-center py-24 text-center">
+                    <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center mb-5">
+                      <svg className="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5M4.5 3h15A1.5 1.5 0 0121 4.5v15A1.5 1.5 0 0119.5 21h-15A1.5 1.5 0 013 19.5v-15A1.5 1.5 0 014.5 3z" />
+                      </svg>
                     </div>
-                  ))}
-              </div>
-            </TabsContent>
-          ))}
+                    <h3 className="text-xl font-bold text-[#253252] mb-2">Photos Coming Soon</h3>
+                    <p className="text-gray-500 max-w-sm">We're compiling our best {cat.label.toLowerCase()} project photos. Check back soon.</p>
+                  </div>
+                ) : (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    {filtered.map((project) => (
+                      <div 
+                        key={project.id} 
+                        className="group relative aspect-[4/3] overflow-hidden rounded-xl bg-gray-100 cursor-pointer shadow-sm hover:shadow-xl transition-all"
+                        onClick={() => setSelectedImage(project.src)}
+                      >
+                        <img 
+                          src={project.src} 
+                          alt={project.alt} 
+                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-[#253252]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                          <ZoomIn className="text-white w-10 h-10 transform scale-50 group-hover:scale-100 transition-transform duration-300" />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </TabsContent>
+            );
+          })}
         </Tabs>
       </div>
 
