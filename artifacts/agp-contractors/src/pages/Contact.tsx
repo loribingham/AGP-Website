@@ -8,7 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Phone, Mail, MapPin, Send, AlertCircle, CheckCircle2 } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { FaFacebook } from "react-icons/fa";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
 
 export function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -203,14 +203,24 @@ export function Contact() {
                   
                   <div className="pt-4 border-t border-white/10">
                     <p className="text-sm text-gray-400 font-medium mb-4">Follow Us</p>
-                    <a 
-                      href="https://www.facebook.com/agpexteriors" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 text-white hover:text-gray-300 transition-colors font-medium"
-                    >
-                      <FaFacebook className="w-6 h-6" /> Facebook
-                    </a>
+                    <div className="flex flex-col gap-3">
+                      <a 
+                        href="https://www.facebook.com/agpexteriors" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-3 text-white hover:text-gray-300 transition-colors font-medium"
+                      >
+                        <FaFacebook className="w-6 h-6" /> Facebook
+                      </a>
+                      <a 
+                        href="https://www.instagram.com/agpcontractors/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-3 text-white hover:text-gray-300 transition-colors font-medium"
+                      >
+                        <FaInstagram className="w-6 h-6" /> Instagram
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
