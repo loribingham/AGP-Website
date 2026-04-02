@@ -82,26 +82,47 @@ export function About() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-24 bg-[#354878]">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-white mb-4">What Builders Say About Us</h2>
-            <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
-          </div>
-          <div className="max-w-3xl mx-auto">
-            <div className="relative bg-white/5 border border-white/10 rounded-2xl p-10 md:p-14">
-              <span className="absolute top-8 left-10 text-primary text-7xl font-serif leading-none select-none">"</span>
-              <p className="text-xl md:text-2xl text-white leading-relaxed italic pt-8">
-                I have been working with AGP for years. The quality of craftsmanship they provide is not only exceptional but their attention to detail, quality control and communication exceeds anyone else. Thank you for your hard work.
-              </p>
-              <div className="mt-8 flex items-center gap-4">
-                <div className="w-12 h-1 bg-primary rounded-full" />
-                <div>
-                  <p className="text-white font-bold text-lg">Michael West</p>
-                  <p className="text-primary font-semibold text-sm uppercase tracking-wider">ARHomes</p>
+      <section className="relative py-28 bg-[#253252] overflow-hidden">
+        {/* Decorative angled background accent */}
+        <div className="absolute inset-y-0 right-0 w-1/2 bg-primary/5 [clip-path:polygon(10%_0%,100%_0%,100%_100%,0%_100%)] z-0" />
+        {/* Giant watermark quote */}
+        <span className="absolute -top-8 right-8 text-[22rem] font-serif text-white/[0.03] leading-none select-none pointer-events-none z-0">"</span>
+
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center max-w-6xl mx-auto">
+
+            {/* Left column */}
+            <div className="lg:col-span-2 text-center lg:text-left">
+              <p className="text-primary font-bold text-xs uppercase tracking-widest mb-4">Builder Testimonial</p>
+              <h2 className="text-4xl font-extrabold text-white mb-8 leading-tight">What Builders Say About Us</h2>
+              <div className="flex justify-center lg:justify-start gap-1 mb-8">
+                {[0,1,2,3,4].map((i) => (
+                  <svg key={i} className="w-7 h-7 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                  </svg>
+                ))}
+              </div>
+              <div className="hidden lg:block w-16 h-1.5 bg-primary rounded-full" />
+            </div>
+
+            {/* Right column — quote card */}
+            <div className="lg:col-span-3">
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-10 shadow-2xl">
+                <p className="text-xl md:text-2xl text-white leading-relaxed italic mb-10">
+                  "I have been working with AGP for years. The quality of craftsmanship they provide is not only exceptional but their attention to detail, quality control and communication exceeds anyone else. Thank you for your hard work."
+                </p>
+                <div className="flex items-center gap-5 pt-6 border-t border-white/10">
+                  <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center shrink-0 shadow-lg shadow-primary/30">
+                    <span className="text-white font-black text-lg tracking-tight">MW</span>
+                  </div>
+                  <div>
+                    <p className="text-white font-bold text-lg">Michael West</p>
+                    <p className="text-primary font-semibold text-sm uppercase tracking-wider">ARHomes</p>
+                  </div>
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
