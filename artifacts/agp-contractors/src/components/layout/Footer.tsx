@@ -27,9 +27,9 @@ export function Footer() {
               className="inline-block mt-5 opacity-90 hover:opacity-100 transition-opacity"
             >
               <img
-                src="https://m.bbb.org/brand/seals/Accredited_Business_Seal_NoRating_RGB.svg"
-                alt="BBB Accredited Business"
-                className="h-20 w-auto"
+                src="/images/bbb-badge.png"
+                alt="BBB Accredited Business A+ Rating"
+                className="h-20 w-auto rounded-lg"
               />
             </a>
           </div>
