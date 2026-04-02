@@ -62,7 +62,7 @@ export function DecksService() {
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Screened Porches</h3>
             <p>
-              Our screened porches are built to create comfortable outdoor spaces that provide shade, airflow, and protection from insects. With proper framing, durable screening systems, and thoughtful integration into the home's exterior, screened porches offer a functional and inviting extension of the living space.
+              Our screened porches are built to create comfortable outdoor spaces that provide shade, airflow, and protection from insects. With durable screening systems and thoughtful integration into the home's exterior, screened porches offer a functional and inviting extension of the living space.
             </p>
 
             <p className="mt-6">

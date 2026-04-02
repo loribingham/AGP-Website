@@ -145,7 +145,7 @@ export function Home() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-white mb-2">Reliable Scheduling</h3>
-                    <p className="text-gray-400">Dedicated project managers to keep your build phases on track from framing to final walkthrough.</p>
+                    <p className="text-gray-400">Dedicated project managers to keep your exterior phases on track from start to final walkthrough.</p>
                   </div>
                 </div>
               </div>
