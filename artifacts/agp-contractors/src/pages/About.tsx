@@ -38,8 +38,11 @@ export function About() {
             <p className="mb-6">
               Founded on the belief that builder-trade relationships should be partnerships, not just transactions, we built our company to solve the biggest headaches in residential construction: communication gaps, scheduling delays, and inconsistent quality across multiple trades.
             </p>
+            <p className="mb-6">
+              By offering comprehensive exterior packages—roofing, siding, decking, gutters, and windows—we give our builder partners what we call the <strong className="text-[#253252]">One Partner Advantage</strong>: a single, accountable point of contact for the entire exterior envelope, under one contract.
+            </p>
             <p>
-              By offering comprehensive exterior packages—including roofing, siding, decking, and windows—we provide our builder partners with a single, accountable point of contact for the entire exterior envelope. This streamlined approach saves superintendents hours of coordination time, prevents phase-to-phase delays, and ensures a consistently high standard of craftsmanship on every home.
+              This streamlined approach saves superintendents hours of coordination time, eliminates phase-to-phase gaps, and ensures a consistently high standard of craftsmanship on every home—from first nail to final walkthrough.
             </p>
           </div>
         </div>

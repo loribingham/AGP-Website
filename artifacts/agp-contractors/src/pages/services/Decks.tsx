@@ -71,9 +71,10 @@ export function DecksService() {
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
-            <h3 className="text-2xl font-bold text-[#253252] mb-4">Elevate your homes' outdoor appeal.</h3>
+            <p className="text-sm font-bold uppercase tracking-widest text-primary mb-3">The One Partner Advantage</p>
+            <h3 className="text-2xl font-bold text-[#253252] mb-4">Decks are just the start.</h3>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Let AGP Contractors build the outdoor spaces your buyers are looking for.
+              Add decks and porches to your roofing, siding, gutters, and windows—all under one contract. One team, one call, one standard of quality across the entire exterior.
             </p>
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold px-8">
               <Link href="/contact">

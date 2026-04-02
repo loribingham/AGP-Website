@@ -78,9 +78,10 @@ export function SidingService() {
           </div>
 
           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 text-center border border-gray-100">
-            <h3 className="text-2xl font-bold text-[#253252] mb-4">Need a siding bid for your next development?</h3>
+            <p className="text-sm font-bold uppercase tracking-widest text-primary mb-3">The One Partner Advantage</p>
+            <h3 className="text-2xl font-bold text-[#253252] mb-4">Siding is just the start.</h3>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              We provide detailed, accurate estimates based on your plans and specifications.
+              Bundle your siding with roofing, gutters, windows, and decks under one contract. One team, one call, one standard of quality across the entire exterior.
             </p>
             <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold px-8">
               <Link href="/contact">

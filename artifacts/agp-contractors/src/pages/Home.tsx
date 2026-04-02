@@ -34,11 +34,15 @@ export function Home() {
             transition={{ duration: 0.8 }}
             className="max-w-4xl"
           >
+            <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-white text-sm font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6">
+              <span className="w-2 h-2 rounded-full bg-primary inline-block" />
+              The One Partner Advantage
+            </div>
             <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight drop-shadow-lg">
               Your Exterior <span className="text-white">Solutions</span> Partner
             </h1>
             <p className="text-lg md:text-2xl text-gray-200 mb-10 max-w-3xl leading-relaxed font-medium">
-              Exceptional craftsmanship and proven processes set us apart. We make it easy by handling the complete exterior package—roofing, siding, decking, and more—so you don't have to waste time coordinating multiple subcontractors.
+              One contractor. One call. Complete exterior. AGP Contractors handles roofing, siding, decking, gutters, and windows—so builders stop juggling trades and start delivering homes on time.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-8 text-lg w-full sm:w-auto shadow-xl shadow-primary/20">
@@ -117,11 +121,12 @@ export function Home() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">Why Partner With Us</h2>
+              <p className="text-sm font-bold uppercase tracking-widest text-primary mb-3">The One Partner Advantage</p>
+              <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">Why Builders Choose AGP</h2>
               <div className="w-20 h-1.5 bg-primary mb-8 rounded-full" />
               
               <p className="text-xl text-gray-300 leading-relaxed mb-10">
-                Coordinating multiple subcontractors is a logistical headache. We streamline your builds by handling the entire exterior envelope with one point of contact, ensuring quality and accountability.
+                Coordinating multiple subcontractors is a logistical headache. Our One Partner Advantage gives you one accountable team for the entire exterior envelope—roofing, siding, gutters, windows, and decks—under a single contract and single point of contact.
               </p>
 
               <div className="space-y-8">
@@ -146,6 +151,18 @@ export function Home() {
                   <div>
                     <h3 className="text-xl font-bold text-white mb-2">Reliable Scheduling</h3>
                     <p className="text-gray-400">Dedicated project managers to keep your exterior phases on track from start to final walkthrough.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="shrink-0 mt-1">
+                    <div className="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center border border-primary/30">
+                      <CheckCircle2 className="w-6 h-6 text-white" />
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-white mb-2">Single Accountability</h3>
+                    <p className="text-gray-400">No finger-pointing between trades. One contract, one team, one standard of quality across every phase of the exterior.</p>
                   </div>
                 </div>
               </div>
@@ -189,11 +206,12 @@ export function Home() {
             viewport={{ once: true }}
             className="max-w-3xl mx-auto"
           >
+            <p className="text-sm font-bold uppercase tracking-widest text-white/60 mb-3">The One Partner Advantage</p>
             <h2 className="text-4xl md:text-5xl font-black text-white mb-6 drop-shadow-sm">
-              Looking for a Reliable Exterior Contractor?
+              Ready to Simplify Your Exterior Trades?
             </h2>
             <p className="text-xl text-white/90 mb-10 font-medium">
-              Contact us to discuss your upcoming builds and request a competitive bid.
+              One call connects you to a complete exterior team. Let's talk about your upcoming builds and put the One Partner Advantage to work for you.
             </p>
             <Button asChild size="lg" className="bg-[#253252] hover:bg-[#253252]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
               <Link href="/contact" data-testid="button-bottom-cta">

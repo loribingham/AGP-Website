@@ -16,8 +16,9 @@ export function Footer() {
                 className="h-16 w-auto object-contain"
               />
             </Link>
+            <p className="text-primary font-bold text-xs uppercase tracking-widest mb-2">The One Partner Advantage</p>
             <p className="text-gray-300 text-sm leading-relaxed max-w-xs">
-              Your trusted trade partner for comprehensive exterior construction packages in Upstate SC and Western NC. We save builders time and money.
+              One contractor. One call. Complete exterior. Roofing, siding, gutters, windows, and decks—serving builders in Upstate SC and Western NC.
             </p>
             <a
               href="https://www.bbb.org/us/sc/greenville/profile/gutters/agp-contractors-llc-0673-90007129"
