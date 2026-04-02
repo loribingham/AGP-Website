@@ -9,8 +9,8 @@ export function WindowsService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
   useMeta({
-    title: "Window Installation Greenville SC | AGP Contractors",
-    description: "Professional window and door installation in Greenville, SC. AGP Contractors installs energy-efficient windows and exterior doors for production and custom home builders across the Carolinas.",
+    title: "New Construction Window & Door Installation for Home Builders | AGP Contractors",
+    description: "Professional window and door installation for production and custom home builders. AGP Contractors installs energy-efficient windows and exterior doors with the precision and reliability builders demand.",
     canonical: "/services/windows",
   });
 

@@ -9,8 +9,8 @@ export function RoofingService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
   useMeta({
-    title: "Roofing Contractor Greenville SC | AGP Contractors",
-    description: "Professional residential roofing installation in Greenville, SC. AGP Contractors installs asphalt shingle and architectural roofing systems for production and custom home builders across the Carolinas.",
+    title: "New Construction Roofing Contractor for Home Builders | AGP Contractors",
+    description: "Professional new construction roofing installation for production and custom home builders. AGP Contractors installs asphalt shingle and architectural roofing systems with the speed and consistency high-volume builders demand.",
     canonical: "/services/roofing",
   });
 

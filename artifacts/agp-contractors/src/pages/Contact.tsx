@@ -15,8 +15,8 @@ export function Contact() {
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
 
   useMeta({
-    title: "Request a Bid | AGP Contractors Greenville SC",
-    description: "Contact AGP Contractors to discuss your upcoming builds and request a competitive bid. Serving production and custom home builders across Greenville, SC and the Carolinas.",
+    title: "Request a Bid | AGP Contractors",
+    description: "Contact AGP Contractors to discuss your upcoming builds and request a competitive bid. Serving production and custom home builders nationwide.",
     canonical: "/contact",
   });
 

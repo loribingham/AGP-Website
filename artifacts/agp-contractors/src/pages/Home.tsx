@@ -8,8 +8,8 @@ import { motion } from "framer-motion";
 
 export function Home() {
   useMeta({
-    title: "Exterior Contractor Greenville SC | AGP Contractors",
-    description: "AGP Contractors is Greenville SC's trusted exterior trade partner for production and custom home builders. Roofing, siding, decks, gutters & windows — one accountable contractor for the complete exterior package.",
+    title: "New Construction Exterior Contractor | AGP Contractors",
+    description: "AGP Contractors is the trusted exterior trade partner for production and custom home builders nationwide. Roofing, siding, decks, gutters & windows — one accountable contractor for the complete exterior package.",
     canonical: "/",
   });
 

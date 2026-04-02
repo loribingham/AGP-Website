@@ -9,8 +9,8 @@ export function DecksService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
   useMeta({
-    title: "Deck Builder Greenville SC | Screened Porches & Railings | AGP Contractors",
-    description: "Custom deck building, screened porches, and railing installation in Greenville, SC. AGP Contractors builds outdoor living spaces for production and custom home builders across the Carolinas.",
+    title: "Deck Builder for Production Home Builders | Screened Porches & Railings | AGP Contractors",
+    description: "Custom deck building, screened porches, and railing installation for production and custom home builders. AGP Contractors delivers outdoor living spaces built to spec, on schedule, at any volume.",
     canonical: "/services/decks",
   });
 

@@ -9,8 +9,8 @@ export function GuttersService() {
   const [emblaRef] = useEmblaCarousel({ loop: true });
 
   useMeta({
-    title: "Gutter Installation Greenville SC | AGP Contractors",
-    description: "Seamless gutter installation and gutter system replacement in Greenville, SC and Upstate South Carolina. AGP Contractors protects new homes with clean, properly pitched gutter systems.",
+    title: "Seamless Gutter Installation for New Construction | AGP Contractors",
+    description: "Seamless gutter installation for production and custom home builders. AGP Contractors protects new homes with clean, properly pitched gutter systems — delivered on your build schedule.",
     canonical: "/services/gutters",
   });
 
