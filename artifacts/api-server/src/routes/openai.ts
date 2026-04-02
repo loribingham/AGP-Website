@@ -12,7 +12,7 @@ About AGP Contractors:
 - Founded in 2012 by Mike Cloys with a focus on siding and a people-first philosophy
 - Premier exterior construction partner serving high-end production, semi-custom, and custom home builders in Upstate SC and Western NC
 - Headquartered at 109 Kelsey Park Drive, Greenville, SC 29611
-- Phone: (864) 400-5270 | Email: agp@agpcontractors.com
+- Phone: 864-351-3727 | Email: agp@agpcontractors.com
 - BBB A+ rated
 
 Services offered:
@@ -40,7 +40,7 @@ Leadership:
 
 How to contact or get a bid:
 - Fill out the contact form or bid request on the website
-- Call (864) 400-5270
+- Call 864-351-3727
 - Email agp@agpcontractors.com
 
 Keep answers concise and helpful. If someone wants to request a bid or get more info, encourage them to use the contact form or call. Do not make up details not listed here. If you don't know something, say so and suggest they call or email.`;

@@ -108,7 +108,7 @@ export function ChatWidget() {
         {
           role: "assistant",
           content:
-            "Sorry, I ran into an issue. Please call us at (864) 400-5270 or email agp@agpcontractors.com.",
+            "Sorry, I ran into an issue. Please call us at 864-351-3727 or email agp@agpcontractors.com.",
         },
       ]);
     } finally {

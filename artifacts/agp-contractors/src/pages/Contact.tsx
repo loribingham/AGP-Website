@@ -169,8 +169,8 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-medium mb-1">Call Us</p>
-                      <a href="tel:864-625-3788" className="text-xl font-bold hover:text-gray-300 transition-colors">
-                        864-625-3788
+                      <a href="tel:864-351-3727" className="text-xl font-bold hover:text-gray-300 transition-colors">
+                        864-351-3727
                       </a>
                     </div>
                   </div>

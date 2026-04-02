@@ -102,7 +102,7 @@ export function PrivacyPolicy() {
                   <a href="mailto:agp@agpcontractors.com" className="text-primary hover:underline">agp@agpcontractors.com</a>
                 </p>
                 <p>
-                  <a href="tel:864-625-3788" className="text-primary hover:underline">864-625-3788</a>
+                  <a href="tel:864-351-3727" className="text-primary hover:underline">864-351-3727</a>
                 </p>
               </div>
             </div>

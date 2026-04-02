@@ -75,8 +75,8 @@ export function Footer() {
                 <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary/20 border border-primary/40 shrink-0 mt-0.5">
                   <Phone className="w-4 h-4 text-white" />
                 </span>
-                <a href="tel:864-625-3788" className="hover:text-white transition-colors text-lg font-medium tracking-wide">
-                  864-625-3788
+                <a href="tel:864-351-3727" className="hover:text-white transition-colors text-lg font-medium tracking-wide">
+                  864-351-3727
                 </a>
               </li>
               <li className="flex items-start gap-3">

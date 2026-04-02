@@ -192,7 +192,7 @@ export function BidModal() {
 
             {status === "error" && (
               <p className="text-sm text-red-600 bg-red-50 border border-red-200 rounded-lg px-4 py-3">
-                Something went wrong. Please try again or call us at 864-625-3788.
+                Something went wrong. Please try again or call us at 864-351-3727.
               </p>
             )}
 
@@ -212,7 +212,7 @@ export function BidModal() {
             </div>
             <p className="text-xs text-gray-400 text-center">
               We respond within one business day. For urgent needs call{" "}
-              <a href="tel:864-625-3788" className="underline">864-625-3788</a>.
+              <a href="tel:864-351-3727" className="underline">864-351-3727</a>.
             </p>
           </form>
         )}
