@@ -141,6 +141,7 @@ export function About() {
               initials="CS"
               name="Cristina Sobrenilla"
               title="Administrative Assistant"
+              photo="/images/team-cristina-sobrenilla.jpg"
               bio="Cristina supports marketing, lead generation, customer service, and automation-driven workflows with 6+ years of experience. She is known for being resourceful, detail-oriented, and proactive — ensuring every customer interaction reflects AGP's commitment to reliability and satisfaction."
             />
           </div>
