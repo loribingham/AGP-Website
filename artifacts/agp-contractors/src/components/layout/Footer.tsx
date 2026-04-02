@@ -19,6 +19,19 @@ export function Footer() {
             <p className="text-gray-300 text-sm leading-relaxed max-w-xs">
               Your trusted trade partner for comprehensive exterior construction packages — nationwide. We save builders time and money.
             </p>
+            <a
+              href="https://www.bbb.org/us/sc/greenville/profile/gutters/agp-contractors-llc-0673-90007129"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="AGP Contractors LLC BBB Business Review"
+              className="inline-block mt-5 opacity-90 hover:opacity-100 transition-opacity"
+            >
+              <img
+                src="https://m.bbb.org/brand/seals/Accredited_Business_Seal_NoRating_RGB.svg"
+                alt="BBB Accredited Business"
+                className="h-20 w-auto"
+              />
+            </a>
           </div>
 
           {/* Quick Links */}
@@ -83,7 +96,7 @@ export function Footer() {
                   Greenville, SC 29615
                 </span>
               </li>
-              <li className="pt-2 flex items-center gap-3">
+              <li className="pt-2">
                 <a 
                   href="https://www.facebook.com/agpexteriors" 
                   target="_blank" 
@@ -92,17 +105,6 @@ export function Footer() {
                   aria-label="Facebook"
                 >
                   <FaFacebook className="w-5 h-5" />
-                </a>
-                <a
-                  href="https://www.bbb.org/us/sc/greenville/profile/gutters/agp-contractors-llc-0673-90007129"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="AGP Contractors BBB Business Review"
-                  className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-primary transition-all duration-300 shrink-0"
-                >
-                  <svg viewBox="0 0 40 40" className="w-7 h-7" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <text x="50%" y="55%" dominantBaseline="middle" textAnchor="middle" fill="white" fontSize="11" fontWeight="800" fontFamily="Arial, sans-serif">BBB</text>
-                  </svg>
                 </a>
               </li>
             </ul>
