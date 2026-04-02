@@ -2,8 +2,6 @@ import { useMeta } from "@/lib/useMeta";
 import { Layout } from "@/components/layout/Layout";
 import { Shield, Target, Users, HeartHandshake, type LucideIcon } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
 
 export function About() {
   useMeta({
@@ -104,21 +102,6 @@ export function About() {
               </Card>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Promise CTA */}
-      <section className="py-24 bg-primary text-center">
-        <div className="container mx-auto px-4 md:px-6">
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
-            We show up. We communicate. We deliver.
-          </h2>
-          <p className="text-xl text-white/90 mb-10 max-w-2xl mx-auto">
-            Experience the difference of working with a true trade partner. Let's discuss your next development.
-          </p>
-          <Button asChild size="lg" className="bg-[#253252] hover:bg-[#253252]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
-            <Link href="/contact">Get in Touch</Link>
-          </Button>
         </div>
       </section>
     </Layout>
