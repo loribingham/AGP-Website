@@ -169,7 +169,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-medium mb-1">Call Us</p>
-                      <a href="tel:864-625-3788" className="text-xl font-bold">
+                      <a href="tel:864-625-3788" className="text-xl font-bold hover:text-primary transition-colors">
                         864-625-3788
                       </a>
                     </div>
@@ -181,7 +181,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-medium mb-1">Email Us</p>
-                      <a href="mailto:agp@agpcontractors.com" className="text-lg font-medium">
+                      <a href="mailto:agp@agpcontractors.com" className="text-lg font-medium hover:text-primary transition-colors">
                         agp@agpcontractors.com
                       </a>
                     </div>
