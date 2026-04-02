@@ -10,7 +10,7 @@ export function WindowsService() {
 
   useMeta({
     title: "New Construction Window & Door Installation for Home Builders | AGP Contractors",
-    description: "Professional window and door installation for production and custom home builders. AGP Contractors installs energy-efficient windows and exterior doors with the precision and reliability builders demand.",
+    description: "Professional window and door installation for production and custom home builders across the Carolinas. AGP Contractors installs energy-efficient windows and exterior doors with the precision and reliability builders demand.",
     canonical: "/services/windows",
   });
 

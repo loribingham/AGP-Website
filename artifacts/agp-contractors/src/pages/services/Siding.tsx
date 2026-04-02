@@ -10,7 +10,7 @@ export function SidingService() {
 
   useMeta({
     title: "New Construction Siding Contractor | Hardie Board & Fiber Cement | AGP Contractors",
-    description: "Expert siding installation for production and custom home builders — fiber cement (Hardie board), vinyl, Trespa, and CertainTeed. AGP Contractors delivers precision, schedule-consistent installs at any volume.",
+    description: "Expert siding installation for production and custom home builders across the Carolinas — fiber cement (Hardie board), vinyl, Trespa, and CertainTeed. AGP Contractors delivers precision, schedule-consistent installs at any volume.",
     canonical: "/services/siding",
   });
 

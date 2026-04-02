@@ -10,7 +10,7 @@ export function DecksService() {
 
   useMeta({
     title: "Deck Builder for Production Home Builders | Screened Porches & Railings | AGP Contractors",
-    description: "Custom deck building, screened porches, and railing installation for production and custom home builders. AGP Contractors delivers outdoor living spaces built to spec, on schedule, at any volume.",
+    description: "Custom deck building, screened porches, and railing installation for production and custom home builders across the Carolinas. AGP Contractors delivers outdoor living spaces built to spec, on schedule, at any volume.",
     canonical: "/services/decks",
   });
 
