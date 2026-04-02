@@ -47,7 +47,7 @@ export function DecksService() {
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
             <h2 className="text-3xl font-bold text-[#253252] mb-6">Custom Decking & Outdoor Living Spaces</h2>
             <p>
-              At AGP Exteriors, we install custom decking and screened porch systems that extend usable living space outdoors while complementing the architecture of the home. Our team focuses on solid workmanship, clean finishing details, and high-quality materials to ensure every project is both durable and visually refined.
+              At AGP Contractors, we install custom decking and screened porch systems that extend usable living space outdoors while complementing the architecture of the home. Our team focuses on solid workmanship, clean finishing details, and high-quality materials to ensure every project is both durable and visually refined.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Composite Decking Systems</h3>
@@ -66,7 +66,7 @@ export function DecksService() {
             </p>
 
             <p className="mt-6">
-              Whether constructing a new deck, adding a screened porch, or installing modern railing systems, AGP Exteriors focuses on craftsmanship, structural integrity, and a finished product that enhances the overall property.
+              Whether constructing a new deck, adding a screened porch, or installing modern railing systems, AGP Contractors focuses on craftsmanship, structural integrity, and a finished product that enhances the overall property.
             </p>
           </div>
 

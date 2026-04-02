@@ -47,7 +47,7 @@ export function RoofingService() {
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
             <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Roofing Installation</h2>
             <p>
-              At AGP Exteriors, we provide professional roofing installation designed to deliver durability, proper system performance, and long-term protection for the home. Because the roof is one of the most critical components of the exterior envelope, our team focuses on high-quality materials, proven installation practices, and careful attention to detail on every project.
+              At AGP Contractors, we provide professional roofing installation designed to deliver durability, proper system performance, and long-term protection for the home. Because the roof is one of the most critical components of the exterior envelope, our team focuses on high-quality materials, proven installation practices, and careful attention to detail on every project.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Roofing Systems We Install</h3>
@@ -65,7 +65,7 @@ export function RoofingService() {
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Full System Integration</h3>
             <p>
-              Each roofing installation is completed with a focus on proper ventilation, flashing, and full system integration to ensure the entire roofing assembly performs as intended. From new construction projects to full roof replacements, AGP Exteriors delivers roofing solutions designed to protect the structure while enhancing the overall appearance of the home.
+              Each roofing installation is completed with a focus on proper ventilation, flashing, and full system integration to ensure the entire roofing assembly performs as intended. From new construction projects to full roof replacements, AGP Contractors delivers roofing solutions designed to protect the structure while enhancing the overall appearance of the home.
             </p>
           </div>
 

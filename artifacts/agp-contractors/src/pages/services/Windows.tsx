@@ -47,7 +47,7 @@ export function WindowsService() {
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
             <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Window Installation</h2>
             <p>
-              At AGP Exteriors, we provide professional window installation designed to enhance the appearance, efficiency, and performance of the home. Our team focuses on precise installation, proper sealing, and careful integration with the exterior envelope to ensure long-term durability and reliable performance.
+              At AGP Contractors, we provide professional window installation designed to enhance the appearance, efficiency, and performance of the home. Our team focuses on precise installation, proper sealing, and careful integration with the exterior envelope to ensure long-term durability and reliable performance.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Precision Installation Standards</h3>
@@ -57,7 +57,7 @@ export function WindowsService() {
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Appearance, Performance & Long-Term Reliability</h3>
             <p>
-              Whether part of a new build or an exterior upgrade, AGP Exteriors provides window installations that balance appearance, performance, and long-term reliability. AGP Exteriors is committed to delivering window installations that improve both the functionality and overall design of the home.
+              Whether part of a new build or an exterior upgrade, AGP Contractors provides window installations that balance appearance, performance, and long-term reliability. AGP Contractors is committed to delivering window installations that improve both the functionality and overall design of the home.
             </p>
           </div>
 

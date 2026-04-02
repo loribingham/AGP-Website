@@ -47,7 +47,7 @@ export function GuttersService() {
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
             <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Gutter Installation</h2>
             <p>
-              At AGP Exteriors, we provide professional gutter installation designed to protect each home from water damage while maintaining a clean, finished look along the roofline. A properly installed gutter system directs rainwater safely away from the roof, siding, foundation, and landscaping. Our team installs high-quality gutter systems that are built to handle heavy rainfall and perform reliably season after season.
+              At AGP Contractors, we provide professional gutter installation designed to protect each home from water damage while maintaining a clean, finished look along the roofline. A properly installed gutter system directs rainwater safely away from the roof, siding, foundation, and landscaping. Our team installs high-quality gutter systems that are built to handle heavy rainfall and perform reliably season after season.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Precision Planning & Installation</h3>
@@ -57,7 +57,7 @@ export function GuttersService() {
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Durable Materials & Modern Solutions</h3>
             <p>
-              AGP Exteriors works with durable materials and modern gutter solutions that blend well with the style of the home. Whether gutters are being installed on a new build or replacing an aging system, the goal is to provide a long-lasting installation that improves both the protection and appearance of the property. With dependable workmanship and quality materials, the result is a gutter system built to handle the elements and perform reliably over time.
+              AGP Contractors works with durable materials and modern gutter solutions that blend well with the style of the home. Whether gutters are being installed on a new build or replacing an aging system, the goal is to provide a long-lasting installation that improves both the protection and appearance of the property. With dependable workmanship and quality materials, the result is a gutter system built to handle the elements and perform reliably over time.
             </p>
           </div>
 

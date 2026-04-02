@@ -59,12 +59,12 @@ export function SidingService() {
           <div className="prose prose-lg max-w-none text-muted-foreground mb-16">
             <h2 className="text-3xl font-bold text-[#253252] mb-6">Professional Siding Installation</h2>
             <p>
-              At AGP Exteriors, we provide professional siding installation using industry-leading materials designed for durability, performance, and long-term curb appeal. Our team focuses on precision installation and attention to detail, ensuring each project meets both structural and aesthetic standards.
+              At AGP Contractors, we provide professional siding installation using industry-leading materials designed for durability, performance, and long-term curb appeal. Our team focuses on precision installation and attention to detail, ensuring each project meets both structural and aesthetic standards.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Trusted Siding Products</h3>
             <p>
-              We work with a variety of trusted siding products, including James Hardie fiber cement siding, as well as factory-finished ColorPlus Technology products that provide consistent color and long-lasting finishes. We also use LP SmartSide, where AGP Exteriors is a Certified Installer, allowing us to deliver siding systems installed according to manufacturer standards.
+              We work with a variety of trusted siding products, including James Hardie fiber cement siding, as well as factory-finished ColorPlus Technology products that provide consistent color and long-lasting finishes. We also use LP SmartSide, where AGP Contractors is a Certified Installer, allowing us to deliver siding systems installed according to manufacturer standards.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Premium & Specialty Materials</h3>
@@ -73,7 +73,7 @@ export function SidingService() {
             </p>
 
             <p className="mt-6">
-              By working with proven materials and established manufacturers, AGP Exteriors delivers siding systems that combine appearance, durability, and reliable performance. Our team is committed to consistent craftsmanship and professional installation across every project.
+              By working with proven materials and established manufacturers, AGP Contractors delivers siding systems that combine appearance, durability, and reliable performance. Our team is committed to consistent craftsmanship and professional installation across every project.
             </p>
           </div>
 
