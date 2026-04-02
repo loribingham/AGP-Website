@@ -126,7 +126,7 @@ export function Home() {
               <div className="w-20 h-1.5 bg-primary mb-8 rounded-full" />
               
               <p className="text-xl text-gray-300 leading-relaxed mb-10">
-                Coordinating multiple subcontractors is a logistical headache. Our One Partner Advantage™ gives you one accountable team for the entire exterior envelope—roofing, siding, gutters, windows, and decks—under a single contract and single point of contact.
+                Coordinating multiple subcontractors is a logistical headache. Our One Partner Advantage™ — powered by our <span className="text-white font-semibold">ConstructSmart™ lean system</span> — gives you one accountable team for the entire exterior envelope—roofing, siding, gutters, windows, and decks—under a single contract and single point of contact.
               </p>
 
               <div className="space-y-8">
@@ -150,7 +150,7 @@ export function Home() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-white mb-2">Reliable Scheduling</h3>
-                    <p className="text-gray-400">Dedicated project managers to keep your exterior phases on track from start to final walkthrough.</p>
+                    <p className="text-gray-400">Our ConstructSmart™ lean system drives every project phase — documented workflows, scheduled touchpoints, and repeatable processes that keep your builds moving from start to final walkthrough.</p>
                   </div>
                 </div>
 
