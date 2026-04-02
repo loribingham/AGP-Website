@@ -169,7 +169,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-medium mb-1">Call Us</p>
-                      <a href="tel:864-625-3788" className="text-xl font-bold hover:text-primary transition-colors">
+                      <a href="tel:864-625-3788" className="text-xl font-bold hover:text-gray-300 transition-colors">
                         864-625-3788
                       </a>
                     </div>
@@ -181,7 +181,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-400 font-medium mb-1">Email Us</p>
-                      <a href="mailto:agp@agpcontractors.com" className="text-lg font-medium hover:text-primary transition-colors">
+                      <a href="mailto:agp@agpcontractors.com" className="text-lg font-medium hover:text-gray-300 transition-colors">
                         agp@agpcontractors.com
                       </a>
                     </div>
@@ -207,7 +207,7 @@ export function Contact() {
                       href="https://www.facebook.com/agpexteriors" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 text-white hover:text-primary transition-colors font-medium"
+                      className="inline-flex items-center gap-3 text-white hover:text-gray-300 transition-colors font-medium"
                     >
                       <FaFacebook className="w-6 h-6" /> Facebook
                     </a>
