@@ -2,12 +2,14 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { Phone, Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useBidModal } from "@/contexts/BidModalContext";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [location] = useLocation();
+  const { open: openBidModal } = useBidModal();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -66,11 +68,13 @@ export function Header() {
             <Link href="/contact" className="text-white hover:text-gray-300 transition-colors font-medium">Contact</Link>
           </nav>
 
-          <Button asChild className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold px-6">
-            <Link href="/contact" data-testid="button-request-bid-header">
-              <Phone className="w-4 h-4" />
-              Request a Bid
-            </Link>
+          <Button
+            onClick={openBidModal}
+            data-testid="button-request-bid-header"
+            className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold px-6"
+          >
+            <Phone className="w-4 h-4" />
+            Request a Bid
           </Button>
         </div>
 
@@ -105,11 +109,12 @@ export function Header() {
           <Link href="/portfolio" className="text-white font-medium">Portfolio</Link>
           <Link href="/contact" className="text-white font-medium">Contact</Link>
 
-          <Button asChild className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold mt-4 py-6 text-lg">
-            <Link href="/contact">
-              <Phone className="w-5 h-5" />
-              Request a Bid
-            </Link>
+          <Button
+            onClick={() => { setMobileMenuOpen(false); openBidModal(); }}
+            className="bg-primary hover:bg-primary/90 text-white gap-2 font-bold mt-4 py-6 text-lg"
+          >
+            <Phone className="w-5 h-5" />
+            Request a Bid
           </Button>
         </nav>
       </div>

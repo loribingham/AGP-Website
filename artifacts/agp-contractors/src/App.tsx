@@ -3,6 +3,8 @@ import { Switch, Route, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { BidModalProvider } from "@/contexts/BidModalContext";
+import { BidModal } from "@/components/BidModal";
 
 // Pages
 import NotFound from "@/pages/not-found";
@@ -52,10 +54,13 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
+        <BidModalProvider>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <Router />
+          </WouterRouter>
+          <BidModal />
+          <Toaster />
+        </BidModalProvider>
       </TooltipProvider>
     </QueryClientProvider>
   );
