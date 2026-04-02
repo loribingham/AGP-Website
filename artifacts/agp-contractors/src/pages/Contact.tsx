@@ -226,19 +226,39 @@ export function Contact() {
               </div>
 
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                <h3 className="text-xl font-bold text-[#253252] mb-4">Service Areas</h3>
-                <div className="flex flex-wrap gap-2">
-                  {[
-                    "Anderson", "Clemson", "Cleveland", "Conestee", "Duncan",
-                    "Easley", "Fountain Inn", "Greenville", "Greer", "Landrum",
-                    "Lyman", "Marietta", "Mauldin", "Moore", "Piedmont",
-                    "Powdersville", "Seneca", "Simpsonville", "Slater", "Taylors",
-                    "Tigerville", "Travelers Rest", "Woodruff"
-                  ].map((area) => (
-                    <span key={area} className="text-sm font-medium text-[#253252] bg-gray-100 px-3 py-1 rounded-full">
-                      {area}
-                    </span>
-                  ))}
+                <h3 className="text-xl font-bold text-[#253252] mb-6">Service Areas</h3>
+                <div className="space-y-5">
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">Upstate SC</p>
+                    <div className="flex flex-wrap gap-2">
+                      {[
+                        "Anderson", "Clemson", "Cleveland", "Conestee", "Duncan",
+                        "Easley", "Fountain Inn", "Greenville", "Greer", "Landrum",
+                        "Lyman", "Marietta", "Mauldin", "Moore", "Piedmont",
+                        "Powdersville", "Seneca", "Simpsonville", "Slater", "Taylors",
+                        "Tigerville", "Travelers Rest", "Woodruff"
+                      ].map((area) => (
+                        <span key={area} className="text-sm font-medium text-[#253252] bg-gray-100 px-3 py-1 rounded-full">
+                          {area}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <p className="text-xs font-bold uppercase tracking-widest text-primary mb-3">Western NC</p>
+                    <div className="flex flex-wrap gap-2">
+                      {[
+                        "Asheville", "Arden", "Black Mountain", "Brevard",
+                        "Columbus", "Fletcher", "Flat Rock", "Hendersonville",
+                        "Horse Shoe", "Mills River", "Saluda", "Tryon",
+                        "Weaverville", "Waynesville"
+                      ].map((area) => (
+                        <span key={area} className="text-sm font-medium text-[#253252] bg-gray-100 px-3 py-1 rounded-full">
+                          {area}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
