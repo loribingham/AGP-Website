@@ -149,11 +149,13 @@ function TeamCard({ initials, name, title, bio, photo }: { initials: string; nam
     <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full overflow-hidden">
       {/* Photo / placeholder */}
       {photo ? (
-        <img
-          src={photo}
-          alt={name}
-          className="w-full h-72 object-cover object-top"
-        />
+        <div className="w-full h-72 bg-gray-100 flex items-center justify-center overflow-hidden">
+          <img
+            src={photo}
+            alt={name}
+            className="h-full w-full object-contain"
+          />
+        </div>
       ) : (
         <div className="w-full h-72 bg-[#253252] flex items-center justify-center">
           <span className="text-4xl font-black text-white/30">{initials}</span>
