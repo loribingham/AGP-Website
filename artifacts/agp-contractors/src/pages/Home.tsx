@@ -36,7 +36,7 @@ export function Home() {
           >
             <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-white text-sm font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6">
               <span className="w-2 h-2 rounded-full bg-primary inline-block" />
-              The One Partner Advantage
+              The One Partner Advantage™
             </div>
             <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight drop-shadow-lg">
               Your Exterior <span className="text-white">Solutions</span> Partner
@@ -121,12 +121,12 @@ export function Home() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <p className="text-sm font-bold uppercase tracking-widest text-primary mb-3">The One Partner Advantage</p>
+              <p className="text-sm font-bold uppercase tracking-widest text-primary mb-3">The One Partner Advantage™</p>
               <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-6">Why Builders Choose AGP</h2>
               <div className="w-20 h-1.5 bg-primary mb-8 rounded-full" />
               
               <p className="text-xl text-gray-300 leading-relaxed mb-10">
-                Coordinating multiple subcontractors is a logistical headache. Our One Partner Advantage gives you one accountable team for the entire exterior envelope—roofing, siding, gutters, windows, and decks—under a single contract and single point of contact.
+                Coordinating multiple subcontractors is a logistical headache. Our One Partner Advantage™ gives you one accountable team for the entire exterior envelope—roofing, siding, gutters, windows, and decks—under a single contract and single point of contact.
               </p>
 
               <div className="space-y-8">
@@ -206,12 +206,12 @@ export function Home() {
             viewport={{ once: true }}
             className="max-w-3xl mx-auto"
           >
-            <p className="text-sm font-bold uppercase tracking-widest text-white/60 mb-3">The One Partner Advantage</p>
+            <p className="text-sm font-bold uppercase tracking-widest text-white/60 mb-3">The One Partner Advantage™</p>
             <h2 className="text-4xl md:text-5xl font-black text-white mb-6 drop-shadow-sm">
               Ready to Simplify Your Exterior Trades?
             </h2>
             <p className="text-xl text-white/90 mb-10 font-medium">
-              One call connects you to a complete exterior team. Let's talk about your upcoming builds and put the One Partner Advantage to work for you.
+              One call connects you to a complete exterior team. Let's talk about your upcoming builds and put the One Partner Advantage™ to work for you.
             </p>
             <Button asChild size="lg" className="bg-[#253252] hover:bg-[#253252]/80 text-white font-bold h-14 px-10 text-lg shadow-xl">
               <Link href="/contact" data-testid="button-bottom-cta">
