@@ -23,7 +23,7 @@ export function Home() {
             alt="Craftsman home exterior" 
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-[#253252]/60 mix-blend-multiply" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#253252]/60 via-transparent to-[#253252]" />
         </div>
         
