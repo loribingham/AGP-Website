@@ -145,21 +145,24 @@ export function About() {
 
 function TeamCard({ initials, name, title, bio, photo }: { initials: string; name: string; title: string; bio: string; photo?: string }) {
   return (
-    <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full">
-      <CardContent className="p-8 text-center flex flex-col items-center">
-        {photo ? (
-          <img
-            src={photo}
-            alt={name}
-            className="w-24 h-24 rounded-full object-cover object-top mb-5 shrink-0 shadow-md"
-          />
-        ) : (
-          <div className="w-20 h-20 bg-[#253252] text-white rounded-full flex items-center justify-center text-xl font-black mb-5 shrink-0">
-            {initials}
-          </div>
-        )}
-        <h3 className="text-lg font-bold text-[#253252] mb-1">{name}</h3>
-        <p className="text-primary font-semibold text-xs uppercase tracking-wider mb-4">{title}</p>
+    <Card className="border-none shadow-md hover:shadow-lg transition-shadow h-full overflow-hidden">
+      {/* Photo / placeholder */}
+      {photo ? (
+        <img
+          src={photo}
+          alt={name}
+          className="w-full h-56 object-cover object-top"
+        />
+      ) : (
+        <div className="w-full h-56 bg-[#253252] flex items-center justify-center">
+          <span className="text-4xl font-black text-white/30">{initials}</span>
+        </div>
+      )}
+
+      {/* Text */}
+      <CardContent className="p-6">
+        <h3 className="text-lg font-bold text-[#253252] mb-0.5">{name}</h3>
+        <p className="text-primary font-semibold text-xs uppercase tracking-wider mb-3">{title}</p>
         <p className="text-muted-foreground text-sm leading-relaxed">{bio}</p>
       </CardContent>
     </Card>
