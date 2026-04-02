@@ -35,7 +35,7 @@ export function Home() {
             className="max-w-4xl"
           >
             <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight drop-shadow-lg">
-              Your Exterior <span className="text-primary">Solutions</span> Partner
+              Your Exterior <span className="text-white">Solutions</span> Partner
             </h1>
             <p className="text-lg md:text-2xl text-gray-200 mb-10 max-w-3xl leading-relaxed font-medium">
               Exceptional craftsmanship and proven processes set us apart. We make it easy by handling the complete exterior package—roofing, siding, decking, and more—so you don't have to waste time coordinating multiple subcontractors.
