@@ -152,10 +152,10 @@ function TeamCard({ initials, name, title, bio, photo }: { initials: string; nam
         <img
           src={photo}
           alt={name}
-          className="w-full h-56 object-cover object-top"
+          className="w-full h-72 object-cover object-top"
         />
       ) : (
-        <div className="w-full h-56 bg-[#253252] flex items-center justify-center">
+        <div className="w-full h-72 bg-[#253252] flex items-center justify-center">
           <span className="text-4xl font-black text-white/30">{initials}</span>
         </div>
       )}
