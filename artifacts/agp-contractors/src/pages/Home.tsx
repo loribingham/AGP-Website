@@ -182,7 +182,7 @@ export function Home() {
               <div className="absolute -inset-4 bg-primary/20 rounded-3xl blur-2xl z-0" />
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
-                  src="/images/home-why-us.png" 
+                  src="/images/home-why-us-v2.png" 
                   alt="Craftsmanship in every detail" 
                   className="w-full h-auto object-cover"
                 />
