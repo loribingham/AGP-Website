@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin } from "lucide-react";
-import { FaFacebook } from "react-icons/fa";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
 
 export function Footer() {
   return (
@@ -97,7 +97,7 @@ export function Footer() {
                   Greenville, SC 29615
                 </span>
               </li>
-              <li className="pt-2">
+              <li className="pt-2 flex items-center gap-3">
                 <a 
                   href="https://www.facebook.com/agpexteriors" 
                   target="_blank" 
@@ -106,6 +106,15 @@ export function Footer() {
                   aria-label="Facebook"
                 >
                   <FaFacebook className="w-5 h-5" />
+                </a>
+                <a 
+                  href="https://www.instagram.com/agpcontractors/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-primary text-white transition-all duration-300"
+                  aria-label="Instagram"
+                >
+                  <FaInstagram className="w-5 h-5" />
                 </a>
               </li>
             </ul>
