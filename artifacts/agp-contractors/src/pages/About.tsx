@@ -129,8 +129,8 @@ function ValueCard({ icon: Icon, title, desc }: { icon: LucideIcon, title: strin
   return (
     <Card className="border-none shadow-sm hover:shadow-md transition-shadow bg-white text-center h-full">
       <CardContent className="p-8">
-        <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
-          <Icon className="w-8 h-8 text-primary" strokeWidth={2} />
+        <div className="w-16 h-16 bg-[#253252]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+          <Icon className="w-8 h-8 text-[#253252]" strokeWidth={2} />
         </div>
         <h3 className="text-xl font-bold text-[#253252] mb-3">{title}</h3>
         <p className="text-muted-foreground text-sm leading-relaxed">{desc}</p>
