@@ -118,6 +118,7 @@ export function About() {
               initials="CW"
               name="Chuck Wagner"
               title="Estimator"
+              photo="/images/team-chuck-wagner.jpg"
               bio="With 40+ years in the trades — spanning installation, engineering, sales, project management, and senior leadership — Chuck brings unmatched depth to estimating and process development. He is known for attention to detail, strong communication, and a passion for lasting client relationships."
             />
             <TeamCard
