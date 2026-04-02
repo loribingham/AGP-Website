@@ -92,7 +92,8 @@ export function Footer() {
                   <MapPin className="w-4 h-4 text-white" />
                 </span>
                 <span>
-                  3620 Pelham Rd. Suite 5-302<br />
+                  3620 Pelham Rd.<br />
+                  Suite 5-302<br />
                   Greenville, SC 29615
                 </span>
               </li>
