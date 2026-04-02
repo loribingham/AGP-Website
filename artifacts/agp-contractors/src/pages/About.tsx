@@ -15,7 +15,7 @@ export function About() {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="relative h-[60vh] min-h-[400px] flex items-end justify-center overflow-hidden">
+      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="/images/about-hero.jpg"
@@ -24,7 +24,7 @@ export function About() {
           />
           <div className="absolute inset-0 bg-[#253252]/60 mix-blend-multiply" />
         </div>
-        <div className="container mx-auto px-4 pb-12 relative z-10 text-center">
+        <div className="container mx-auto px-4 pt-16 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">Our Story</h1>
           <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
         </div>
