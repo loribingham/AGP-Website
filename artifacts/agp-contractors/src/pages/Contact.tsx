@@ -207,7 +207,7 @@ export function Contact() {
                       href="https://www.facebook.com/agpexteriors" 
                       target="_blank" 
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 text-white font-medium"
+                      className="inline-flex items-center gap-3 text-white hover:text-primary transition-colors font-medium"
                     >
                       <FaFacebook className="w-6 h-6" /> Facebook
                     </a>
