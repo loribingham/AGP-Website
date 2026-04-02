@@ -81,6 +81,31 @@ export function About() {
         </div>
       </section>
 
+      {/* Testimonials Section */}
+      <section className="py-24 bg-[#354878]">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-extrabold text-white mb-4">What Builders Say About Us</h2>
+            <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
+          </div>
+          <div className="max-w-3xl mx-auto">
+            <div className="relative bg-white/5 border border-white/10 rounded-2xl p-10 md:p-14">
+              <span className="absolute top-8 left-10 text-primary text-7xl font-serif leading-none select-none">"</span>
+              <p className="text-xl md:text-2xl text-white leading-relaxed italic pt-8">
+                I have been working with AGP for years. The quality of craftsmanship they provide is not only exceptional but their attention to detail, quality control and communication exceeds anyone else. Thank you for your hard work.
+              </p>
+              <div className="mt-8 flex items-center gap-4">
+                <div className="w-12 h-1 bg-primary rounded-full" />
+                <div>
+                  <p className="text-white font-bold text-lg">Michael West</p>
+                  <p className="text-primary font-semibold text-sm uppercase tracking-wider">ARHomes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Leadership Team Section */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
