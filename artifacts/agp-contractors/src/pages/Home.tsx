@@ -150,7 +150,7 @@ export function Home() {
                   </div>
                   <div>
                     <h3 className="text-xl font-bold text-white mb-2">Reliable Scheduling</h3>
-                    <p className="text-gray-400">Our ConstructSmart™ lean system drives every project phase — documented workflows, scheduled touchpoints, and repeatable processes that keep your builds moving from start to final walkthrough.</p>
+                    <p className="text-gray-400">Our ConstructSmart™ lean system drives every exterior phase — documented workflows, scheduled touchpoints, and repeatable processes that keep our scope on time and out of your way.</p>
                   </div>
                 </div>
 
