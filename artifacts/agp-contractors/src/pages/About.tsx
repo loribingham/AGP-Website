@@ -127,6 +127,7 @@ export function About() {
               initials="AC"
               name="Austin Cloys"
               title="Project Manager"
+              photo="/images/team-austin-cloys.jpg"
               bio="Austin specializes in project coordination and quality control on custom and semi-custom residential builds. He is known for leadership, adaptability, and integrity — taking pride in supporting the team and delivering a great client experience from start to finish."
             />
             <TeamCard
