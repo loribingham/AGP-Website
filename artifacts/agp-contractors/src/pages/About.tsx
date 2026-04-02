@@ -22,7 +22,7 @@ export function About() {
             alt="AGP Contractors Team"
             className="w-full h-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-[#253252]/80 mix-blend-multiply" />
+          <div className="absolute inset-0 bg-[#253252]/60 mix-blend-multiply" />
         </div>
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-black text-white mb-6 drop-shadow-lg">Our Story</h1>
