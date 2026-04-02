@@ -10,7 +10,7 @@ export function GuttersService() {
 
   useMeta({
     title: "Seamless Gutter Installation for New Construction | AGP Contractors",
-    description: "Seamless gutter installation for production and custom home builders across the Carolinas. AGP Contractors protects new homes with clean, properly pitched gutter systems — delivered on your build schedule.",
+    description: "Seamless gutter installation for production and custom home builders in Upstate SC and Western NC. AGP Contractors protects new homes with clean, properly pitched gutter systems — delivered on your build schedule.",
     canonical: "/services/gutters",
   });
 
