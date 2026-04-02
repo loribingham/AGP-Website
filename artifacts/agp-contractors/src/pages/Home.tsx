@@ -42,7 +42,7 @@ export function Home() {
               Your Exterior <span className="text-white">Solutions</span> Partner
             </h1>
             <p className="text-lg md:text-2xl text-gray-200 mb-10 max-w-3xl leading-relaxed font-medium">
-              One contractor. One call. Complete exterior. With over a decade of experience, AGP Contractors handles roofing, siding, decking, gutters, and windows—so builders stop juggling trades and start delivering homes on time.
+              One contractor. One call. Complete exterior. AGP Contractors handles roofing, siding, decking, gutters, and windows—so builders stop juggling trades and start delivering homes on time.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-8 text-lg w-full sm:w-auto shadow-xl shadow-primary/20">
