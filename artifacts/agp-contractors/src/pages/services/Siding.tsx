@@ -15,6 +15,7 @@ export function SidingService() {
   });
 
   const images = [
+    "/images/portfolio-siding-hardie.jpg",
     "/images/siding-1.png",
     "/images/siding-2.png"
   ];
@@ -47,10 +48,8 @@ export function SidingService() {
           <div className="mb-16 pb-12 border-b border-gray-100">
             <h3 className="text-center text-sm font-bold uppercase tracking-wider text-muted-foreground mb-8">Trusted Materials & Partners</h3>
             <div className="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-70">
-              <span className="text-xl font-bold text-[#253252]">James Hardie</span>
               <span className="text-xl font-bold text-[#253252]">ColorPlus® Technology</span>
               <span className="text-xl font-bold text-[#253252]">LP SmartSide®</span>
-              <span className="text-xl font-bold text-[#253252]">Haida Skirl</span>
               <span className="text-xl font-bold text-[#253252]">Trespa</span>
               <span className="text-xl font-bold text-[#253252]">CertainTeed</span>
             </div>
@@ -64,12 +63,12 @@ export function SidingService() {
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Trusted Siding Products</h3>
             <p>
-              We work with a variety of trusted siding products, including James Hardie fiber cement siding, as well as factory-finished ColorPlus Technology products that provide consistent color and long-lasting finishes. We also use LP SmartSide, where AGP Contractors is a Certified Installer, allowing us to deliver siding systems installed according to manufacturer standards.
+              We work with a variety of trusted siding products, including fiber cement siding and factory-finished ColorPlus® Technology products that provide consistent color and long-lasting finishes. We also install LP SmartSide®, where AGP Contractors is a Certified Installer, delivering siding systems to manufacturer standards.
             </p>
 
             <h3 className="text-2xl font-bold text-[#253252] mt-10 mb-4">Premium & Specialty Materials</h3>
             <p>
-              Our team also installs premium materials such as Haida Skirl siding for distinctive architectural designs and Trespa panels for modern exterior applications. To complete the exterior envelope, we use high-quality trim products like MiraTEC composite trim for clean lines and durability, along with siding solutions from CertainTeed.
+              Our team also installs Trespa panels for modern exterior applications and siding solutions from CertainTeed. To complete the exterior envelope, we use high-quality trim products like MiraTEC composite trim for clean lines and lasting durability.
             </p>
 
             <p className="mt-6">
