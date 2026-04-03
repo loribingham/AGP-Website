@@ -21,8 +21,7 @@ export function Home() {
           <img 
             src="/images/home-hero.jpg" 
             alt="Craftsman home exterior" 
-            className="w-full h-full object-cover object-center scale-105"
-            style={{ filter: "blur(1.5px)" }}
+            className="w-full h-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-[#253252]/70 mix-blend-multiply" />
           <div className="absolute inset-0 bg-gradient-to-b from-[#253252]/60 via-transparent to-[#253252]" />

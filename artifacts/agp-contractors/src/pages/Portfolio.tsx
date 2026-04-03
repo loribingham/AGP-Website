@@ -24,16 +24,16 @@ export function Portfolio() {
   ];
 
   const projects = [
-    { id: 1,  category: "siding",   src: "/images/portfolio-siding-1.jpg",   alt: "Cedar siding and stone — full exterior view",                   pos: "center 65%" },
-    { id: 2,  category: "siding",   src: "/images/portfolio-siding-2.jpg",   alt: "Board & batten siding detail with dormer and garage",            pos: "center 30%" },
-    { id: 3,  category: "siding",   src: "/images/portfolio-siding-3.jpg",   alt: "Natural wood lap siding corner detail",                          pos: "center center" },
-    { id: 4,  category: "siding",   src: "/images/portfolio-siding-4.jpg",   alt: "Cedar siding soffit and timber-frame entry",                     pos: "center 40%" },
-    { id: 5,  category: "siding",   src: "/images/portfolio-siding-5.jpg",   alt: "Mixed siding — wood, board & batten, and stone",                 pos: "center center" },
-    { id: 6,  category: "siding",   src: "/images/portfolio-siding-6.jpg",   alt: "Natural wood lap siding in warm sunlight — close detail",        pos: "center center" },
-    { id: 7,  category: "roofing",  src: "/images/portfolio-roofing-1.jpg",  alt: "Architectural shingle roofing with timber-frame gable detail",   pos: "center center" },
-    { id: 8,  category: "siding",   src: "/images/portfolio-siding-7.jpg",   alt: "Brick and board & batten siding — front elevation",              pos: "center top" },
-    { id: 9,  category: "siding",   src: "/images/portfolio-siding-8.jpg",   alt: "Brick exterior with mixed siding — corner elevation",            pos: "center top" },
-    { id: 10, category: "siding",   src: "/images/portfolio-siding-9.jpg",   alt: "White lap siding with brick — rear elevation under construction", pos: "center top" },
+    { id: 1,  category: "siding",   src: "/images/portfolio-siding-1.jpg",   thumb: "/images/portfolio-siding-1-thumb.jpg",   alt: "Cedar siding and stone — full exterior view",                    pos: "center 65%" },
+    { id: 2,  category: "siding",   src: "/images/portfolio-siding-2.jpg",   thumb: "/images/portfolio-siding-2-thumb.jpg",   alt: "Board & batten siding detail with dormer and garage",             pos: "center 30%" },
+    { id: 3,  category: "siding",   src: "/images/portfolio-siding-3.jpg",   thumb: "/images/portfolio-siding-3-thumb.jpg",   alt: "Natural wood lap siding corner detail",                           pos: "center center" },
+    { id: 4,  category: "siding",   src: "/images/portfolio-siding-4.jpg",   thumb: "/images/portfolio-siding-4-thumb.jpg",   alt: "Cedar siding soffit and timber-frame entry",                      pos: "center 40%" },
+    { id: 5,  category: "siding",   src: "/images/portfolio-siding-5.jpg",   thumb: "/images/portfolio-siding-5-thumb.jpg",   alt: "Mixed siding — wood, board & batten, and stone",                  pos: "center center" },
+    { id: 6,  category: "siding",   src: "/images/portfolio-siding-6.jpg",   thumb: "/images/portfolio-siding-6-thumb.jpg",   alt: "Natural wood lap siding in warm sunlight — close detail",         pos: "center center" },
+    { id: 7,  category: "roofing",  src: "/images/portfolio-roofing-1.jpg",  thumb: "/images/portfolio-roofing-1-thumb.jpg",  alt: "Architectural shingle roofing with timber-frame gable detail",    pos: "center center" },
+    { id: 8,  category: "siding",   src: "/images/portfolio-siding-7.jpg",   thumb: "/images/portfolio-siding-7-thumb.jpg",   alt: "Brick and board & batten siding — front elevation",               pos: "center top" },
+    { id: 9,  category: "siding",   src: "/images/portfolio-siding-8.jpg",   thumb: "/images/portfolio-siding-8-thumb.jpg",   alt: "Brick exterior with mixed siding — corner elevation",             pos: "center top" },
+    { id: 10, category: "siding",   src: "/images/portfolio-siding-9.jpg",   thumb: "/images/portfolio-siding-9-thumb.jpg",   alt: "White lap siding with brick — rear elevation under construction",  pos: "center top" },
   ];
 
   const getFilteredProjects = (catId: string) =>
@@ -90,10 +90,10 @@ export function Portfolio() {
                         onClick={() => setSelectedImage(project.src)}
                       >
                         <img 
-                          src={project.src} 
+                          src={project.thumb} 
                           alt={project.alt} 
-                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 scale-105"
-                          style={{ objectPosition: project.pos, filter: "blur(1px)" }}
+                          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                          style={{ objectPosition: project.pos }}
                           loading="lazy"
                         />
                         <div className="absolute inset-0 bg-[#253252]/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
