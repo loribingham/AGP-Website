@@ -150,3 +150,9 @@ id = "zzgF7C_p7n9TRW7yd8uBu"
 uri = "file://artifacts/agp-contractors/public/images/icon-windows.png"
 type = "image"
 title = "home windows photo"
+
+[[generated]]
+id = "riODD9sgfcmaEeiwfYU4V"
+uri = "file://artifacts/agp-contractors/public/images/portfolio-siding-hardie.png"
+type = "image"
+title = "generated_image"
