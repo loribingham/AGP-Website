@@ -15,6 +15,7 @@ export function GuttersService() {
   });
 
   const images = [
+    "/images/portfolio-gutters-1.jpg",
     "/images/gutters-1.png",
     "/images/gutters-2.png"
   ];
