@@ -44,12 +44,6 @@ function Carousel({ projects }: { projects: Project[] }) {
           style={{ objectPosition: current.pos }}
         />
 
-        {/* Caption bar */}
-        <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent px-8 pt-16 pb-6 flex items-end justify-between">
-          <p className="text-white font-semibold text-lg drop-shadow">{current.alt}</p>
-          <span className="text-white/80 text-sm font-medium tabular-nums">{index + 1} / {projects.length}</span>
-        </div>
-
         {/* Prev button */}
         {projects.length > 1 && (
           <>
