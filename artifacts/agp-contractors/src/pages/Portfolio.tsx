@@ -119,9 +119,9 @@ export function Portfolio() {
     { id: 5,  category: "siding",  src: "/images/portfolio-siding-5.jpg",  alt: "Mixed siding — wood, board & batten, and stone",                pos: "center center" },
     { id: 6,  category: "siding",  src: "/images/portfolio-siding-6.jpg",  alt: "Natural wood lap siding in warm sunlight",                      pos: "center center" },
     { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1.jpg", alt: "Architectural shingle roofing with timber-frame gable detail",  pos: "center center" },
-    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",  alt: "Brick and board & batten siding — front elevation",             pos: "center top" },
-    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",  alt: "Brick exterior with mixed siding — corner elevation",           pos: "center top" },
-    { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",  alt: "White lap siding with brick — rear elevation",                  pos: "center top" },
+    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",  alt: "Brick and board & batten siding — front elevation",             pos: "center 40%" },
+    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",  alt: "Brick exterior with mixed siding — corner elevation",           pos: "center 40%" },
+    { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",  alt: "White lap siding with brick — rear elevation",                  pos: "center 40%" },
   ];
 
   const filtered = projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
