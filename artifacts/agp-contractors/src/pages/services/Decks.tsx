@@ -15,7 +15,7 @@ export function DecksService() {
   });
 
   const images = [
-    "/images/decks-1.png",
+    "/images/decks-1.jpg",
     "/images/decks-2.png"
   ];
 

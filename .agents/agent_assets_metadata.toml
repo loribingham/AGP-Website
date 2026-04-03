@@ -156,3 +156,9 @@ id = "riODD9sgfcmaEeiwfYU4V"
 uri = "file://artifacts/agp-contractors/public/images/portfolio-siding-hardie.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "kx8oenB9_UgzLBGcW5Npb"
+uri = "file://artifacts/agp-contractors/public/images/decks-hero.png"
+type = "image"
+title = "generated_image"
