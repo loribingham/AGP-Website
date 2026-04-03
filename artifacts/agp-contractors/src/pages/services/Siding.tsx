@@ -15,7 +15,7 @@ export function SidingService() {
   });
 
   const images = [
-    "/images/portfolio-siding-hardie.jpg",
+    "/images/portfolio-siding-hardie-landscape.jpg",
     "/images/siding-1.png",
     "/images/siding-2.png"
   ];
