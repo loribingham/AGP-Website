@@ -112,16 +112,16 @@ export function Portfolio() {
   ];
 
   const projects: Project[] = [
-    { id: 1,  category: "siding",  src: "/images/portfolio-siding-1.jpg",  alt: "Cedar siding and stone — full exterior view",                   pos: "center 65%" },
-    { id: 2,  category: "siding",  src: "/images/portfolio-siding-2.jpg",  alt: "Board & batten siding with dormer and garage",                  pos: "center 50%" },
-    { id: 3,  category: "siding",  src: "/images/portfolio-siding-3.jpg",  alt: "Natural wood lap siding corner detail",                         pos: "center center" },
-    { id: 4,  category: "siding",  src: "/images/portfolio-siding-4.jpg",  alt: "Cedar siding soffit and timber-frame entry",                    pos: "center center" },
-    { id: 5,  category: "siding",  src: "/images/portfolio-siding-5.jpg",  alt: "Mixed siding — wood, board & batten, and stone",                pos: "center center" },
-    { id: 6,  category: "siding",  src: "/images/portfolio-siding-6.jpg",  alt: "Natural wood lap siding in warm sunlight",                      pos: "center center" },
-    { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1.jpg", alt: "Architectural shingle roofing with timber-frame gable detail",  pos: "center center" },
-    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",  alt: "Brick and board & batten siding — front elevation",             pos: "center 58%" },
-    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",  alt: "Brick exterior with mixed siding — corner elevation",           pos: "center 60%" },
-    { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",  alt: "White lap siding with brick — rear elevation",                  pos: "center 72%" },
+    { id: 1,  category: "siding",  src: "/images/portfolio-siding-1-crop.jpg",  alt: "Cedar siding and stone — full exterior view",                  pos: "center center" },
+    { id: 2,  category: "siding",  src: "/images/portfolio-siding-2-crop.jpg",  alt: "Board & batten siding with dormer and garage",                 pos: "center center" },
+    { id: 3,  category: "siding",  src: "/images/portfolio-siding-3-crop.jpg",  alt: "Natural wood lap siding corner detail",                        pos: "center center" },
+    { id: 4,  category: "siding",  src: "/images/portfolio-siding-4-crop.jpg",  alt: "Cedar siding soffit and timber-frame entry",                   pos: "center center" },
+    { id: 5,  category: "siding",  src: "/images/portfolio-siding-5-crop.jpg",  alt: "Mixed siding — wood, board & batten, and stone",               pos: "center center" },
+    { id: 6,  category: "siding",  src: "/images/portfolio-siding-6-crop.jpg",  alt: "Natural wood lap siding in warm sunlight",                     pos: "center center" },
+    { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1-crop.jpg", alt: "Architectural shingle roofing with timber-frame gable detail", pos: "center center" },
+    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7-crop.jpg",  alt: "Brick and board & batten siding — front elevation",            pos: "center center" },
+    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8-crop.jpg",  alt: "Brick exterior with mixed siding — corner elevation",          pos: "center center" },
+    { id: 10, category: "siding",  src: "/images/portfolio-siding-9-crop.jpg",  alt: "White lap siding with brick — rear elevation",                 pos: "center center" },
   ];
 
   const filtered = projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
