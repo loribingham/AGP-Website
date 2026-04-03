@@ -77,7 +77,7 @@ router.post("/contact", async (req, res) => {
   try {
     await transporter.sendMail({
       from: `"AGP Contractors Website" <${gmailUser}>`,
-      to: "agp@agpcontractors.com",
+      to: ["agp@agpcontractors.com", "lori.bingham@agpcontractors.com"],
       replyTo: email,
       subject: `New Bid Request from ${name}`,
       html,
@@ -176,7 +176,7 @@ router.post("/bid", async (req, res) => {
   try {
     await transporter.sendMail({
       from: `"AGP Contractors Website" <${gmailUser}>`,
-      to: "agp@agpcontractors.com",
+      to: ["agp@agpcontractors.com", "lori.bingham@agpcontractors.com"],
       replyTo: email,
       subject: `Bid Request — ${fullName} at ${company}`,
       html,
