@@ -60,7 +60,7 @@ export function Footer() {
               <li><Link href="/services/siding" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Siding</Link></li>
               <li><Link href="/services/roofing" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Roofing</Link></li>
               <li><Link href="/services/gutters" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Gutters</Link></li>
-              <li><Link href="/services/windows" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Windows & Doors</Link></li>
+              <li><Link href="/services/windows" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Windows</Link></li>
               <li><Link href="/services/decks" className="text-gray-300 hover:text-white transition-colors flex items-center gap-2"><span className="text-primary text-xs">▶</span> Decks & Porches</Link></li>
             </ul>
           </div>

@@ -59,7 +59,7 @@ export function Header() {
                 <Link href="/services/siding" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Siding</Link>
                 <Link href="/services/roofing" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Roofing</Link>
                 <Link href="/services/gutters" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Gutters</Link>
-                <Link href="/services/windows" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Windows & Doors</Link>
+                <Link href="/services/windows" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Windows</Link>
                 <Link href="/services/decks" className="block px-4 py-2 text-foreground hover:bg-muted hover:text-primary transition-colors">Decks & Porches</Link>
               </div>
             </div>
@@ -103,7 +103,7 @@ export function Header() {
               <Link href="/services/siding" className="text-white font-medium">Siding</Link>
               <Link href="/services/roofing" className="text-white font-medium">Roofing</Link>
               <Link href="/services/gutters" className="text-white font-medium">Gutters</Link>
-              <Link href="/services/windows" className="text-white font-medium">Windows & Doors</Link>
+              <Link href="/services/windows" className="text-white font-medium">Windows</Link>
               <Link href="/services/decks" className="text-white font-medium">Decks & Porches</Link>
             </div>
           </div>

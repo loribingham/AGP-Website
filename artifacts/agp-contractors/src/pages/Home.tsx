@@ -102,7 +102,7 @@ export function Home() {
             />
             <ExpertiseCard 
               image="/images/icon-windows.png"
-              title="Windows & Doors"
+              title="Windows"
               desc="Volume installation of energy-efficient windows and doors to keep projects moving."
               link="/services/windows"
               delay={0.5}
