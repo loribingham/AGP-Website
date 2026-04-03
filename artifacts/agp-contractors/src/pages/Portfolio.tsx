@@ -121,7 +121,6 @@ export function Portfolio() {
     { id: 5,  category: "siding",  src: "/images/portfolio-siding-5-crop.jpg",  alt: "Mixed siding — wood, board & batten, and stone",               orientation: "landscape" },
     { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1-crop.jpg", alt: "Architectural shingle roofing with timber-frame gable detail", orientation: "landscape" },
     { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",       alt: "Brick and board & batten siding — front elevation",            orientation: "portrait"  },
-    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",       alt: "Brick exterior with mixed siding — corner elevation",          orientation: "portrait"  },
     { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",       alt: "White lap siding with brick — rear elevation",                 orientation: "portrait"  },
   ];
 
