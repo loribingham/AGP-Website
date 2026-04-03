@@ -119,7 +119,6 @@ export function Portfolio() {
     { id: 3,  category: "siding",  src: "/images/portfolio-siding-3.jpg",       alt: "Natural wood lap siding corner detail",                        orientation: "portrait"  },
     { id: 4,  category: "siding",  src: "/images/portfolio-siding-4-crop.jpg",  alt: "Cedar siding soffit and timber-frame entry",                   orientation: "landscape" },
     { id: 5,  category: "siding",  src: "/images/portfolio-siding-5-crop.jpg",  alt: "Mixed siding — wood, board & batten, and stone",               orientation: "landscape" },
-    { id: 6,  category: "siding",  src: "/images/portfolio-siding-6.jpg",       alt: "Natural wood lap siding in warm sunlight",                     orientation: "portrait"  },
     { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1-crop.jpg", alt: "Architectural shingle roofing with timber-frame gable detail", orientation: "landscape" },
     { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",       alt: "Brick and board & batten siding — front elevation",            orientation: "portrait"  },
     { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",       alt: "Brick exterior with mixed siding — corner elevation",          orientation: "portrait"  },
