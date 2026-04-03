@@ -8,7 +8,7 @@ type Project = {
   category: string;
   src: string;
   alt: string;
-  pos: string;
+  orientation: "landscape" | "portrait";
 };
 
 function Carousel({ projects }: { projects: Project[] }) {
@@ -17,9 +17,7 @@ function Carousel({ projects }: { projects: Project[] }) {
   const prev = useCallback(() => setIndex((i) => (i - 1 + projects.length) % projects.length), [projects.length]);
   const next = useCallback(() => setIndex((i) => (i + 1) % projects.length), [projects.length]);
 
-  useEffect(() => {
-    setIndex(0);
-  }, [projects]);
+  useEffect(() => { setIndex(0); }, [projects]);
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
@@ -31,17 +29,24 @@ function Carousel({ projects }: { projects: Project[] }) {
   }, [prev, next]);
 
   const current = projects[index];
+  const isPortrait = current.orientation === "portrait";
 
   return (
     <div className="w-full">
       {/* Main image */}
-      <div className="relative w-full bg-gray-900 rounded-2xl overflow-hidden shadow-2xl" style={{ height: "70vh", minHeight: 420 }}>
+      <div
+        className="relative w-full bg-[#1a1f2e] rounded-2xl overflow-hidden shadow-2xl flex items-center justify-center"
+        style={{ height: "75vh", minHeight: 460 }}
+      >
         <img
           key={current.src}
           src={current.src}
           alt={current.alt}
-          className="w-full h-full object-cover transition-opacity duration-300"
-          style={{ objectPosition: current.pos }}
+          className={`transition-opacity duration-300 ${
+            isPortrait
+              ? "h-full w-auto object-contain"
+              : "w-full h-full object-cover"
+          }`}
         />
 
         {/* Prev button */}
@@ -54,8 +59,6 @@ function Carousel({ projects }: { projects: Project[] }) {
             >
               <ChevronLeft className="w-8 h-8" strokeWidth={2.5} />
             </button>
-
-            {/* Next button */}
             <button
               onClick={next}
               aria-label="Next image"
@@ -85,7 +88,6 @@ function Carousel({ projects }: { projects: Project[] }) {
         </div>
       )}
 
-      {/* Arrow key hint */}
       <p className="text-center text-gray-400 text-sm mt-4">
         Use arrow keys or click the buttons to browse
       </p>
@@ -112,16 +114,16 @@ export function Portfolio() {
   ];
 
   const projects: Project[] = [
-    { id: 1,  category: "siding",  src: "/images/portfolio-siding-1-crop.jpg",  alt: "Cedar siding and stone — full exterior view",                  pos: "center center" },
-    { id: 2,  category: "siding",  src: "/images/portfolio-siding-2-crop.jpg",  alt: "Board & batten siding with dormer and garage",                 pos: "center center" },
-    { id: 3,  category: "siding",  src: "/images/portfolio-siding-3-crop.jpg",  alt: "Natural wood lap siding corner detail",                        pos: "center center" },
-    { id: 4,  category: "siding",  src: "/images/portfolio-siding-4-crop.jpg",  alt: "Cedar siding soffit and timber-frame entry",                   pos: "center center" },
-    { id: 5,  category: "siding",  src: "/images/portfolio-siding-5-crop.jpg",  alt: "Mixed siding — wood, board & batten, and stone",               pos: "center center" },
-    { id: 6,  category: "siding",  src: "/images/portfolio-siding-6-crop.jpg",  alt: "Natural wood lap siding in warm sunlight",                     pos: "center center" },
-    { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1-crop.jpg", alt: "Architectural shingle roofing with timber-frame gable detail", pos: "center center" },
-    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7-crop.jpg",  alt: "Brick and board & batten siding — front elevation",            pos: "center center" },
-    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8-crop.jpg",  alt: "Brick exterior with mixed siding — corner elevation",          pos: "center center" },
-    { id: 10, category: "siding",  src: "/images/portfolio-siding-9-crop.jpg",  alt: "White lap siding with brick — rear elevation",                 pos: "center center" },
+    { id: 1,  category: "siding",  src: "/images/portfolio-siding-1-crop.jpg",  alt: "Cedar siding and stone — full exterior view",                  orientation: "landscape" },
+    { id: 2,  category: "siding",  src: "/images/portfolio-siding-2.jpg",       alt: "Board & batten siding with dormer and garage",                 orientation: "portrait"  },
+    { id: 3,  category: "siding",  src: "/images/portfolio-siding-3.jpg",       alt: "Natural wood lap siding corner detail",                        orientation: "portrait"  },
+    { id: 4,  category: "siding",  src: "/images/portfolio-siding-4-crop.jpg",  alt: "Cedar siding soffit and timber-frame entry",                   orientation: "landscape" },
+    { id: 5,  category: "siding",  src: "/images/portfolio-siding-5-crop.jpg",  alt: "Mixed siding — wood, board & batten, and stone",               orientation: "landscape" },
+    { id: 6,  category: "siding",  src: "/images/portfolio-siding-6.jpg",       alt: "Natural wood lap siding in warm sunlight",                     orientation: "portrait"  },
+    { id: 7,  category: "roofing", src: "/images/portfolio-roofing-1-crop.jpg", alt: "Architectural shingle roofing with timber-frame gable detail", orientation: "landscape" },
+    { id: 8,  category: "siding",  src: "/images/portfolio-siding-7.jpg",       alt: "Brick and board & batten siding — front elevation",            orientation: "portrait"  },
+    { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",       alt: "Brick exterior with mixed siding — corner elevation",          orientation: "portrait"  },
+    { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",       alt: "White lap siding with brick — rear elevation",                 orientation: "portrait"  },
   ];
 
   const filtered = projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
@@ -157,7 +159,6 @@ export function Portfolio() {
           ))}
         </div>
 
-        {/* Carousel or empty state */}
         {isEmpty ? (
           <div className="flex flex-col items-center justify-center py-24 text-center">
             <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center mb-5">
