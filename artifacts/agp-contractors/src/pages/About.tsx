@@ -226,6 +226,14 @@ export function About() {
               photo="/images/team-cristina-sobrenilla.jpg"
               bio="Cristina supports marketing, lead generation, customer service, and automation-driven workflows with 6+ years of experience. She is known for being resourceful, detail-oriented, and proactive — ensuring every customer interaction reflects AGP's commitment to reliability and satisfaction."
             />
+            <TeamCard
+              square
+              initials="BR"
+              name="Bea Rivera"
+              title="Assistant Estimator"
+              photo="/images/team-bea-rivera.jpg"
+              bio="Bio coming soon."
+            />
           </div>
         </div>
       </section>
