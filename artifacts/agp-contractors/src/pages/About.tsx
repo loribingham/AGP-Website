@@ -51,6 +51,18 @@ export function About() {
         </div>
       </section>
 
+      {/* ConstructSmart Section */}
+      <section className="py-20 bg-[#354878]">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <p className="text-primary font-bold text-xs uppercase tracking-widest mb-4">Our Process</p>
+          <h2 className="text-4xl font-extrabold text-white mb-6">The ConstructSmart™ Lean System</h2>
+          <div className="w-16 h-1.5 bg-primary mb-8 rounded-full" />
+          <p className="text-gray-300 text-lg leading-relaxed">
+            ConstructSmart™ is our proprietary lean operating system — a set of standardized workflows, communication protocols, and quality checkpoints built specifically for exterior trade work at scale. Every crew, every project, every phase follows the same proven process.
+          </p>
+        </div>
+      </section>
+
       {/* Core Values Section (Repeated as requested) */}
       <section className="py-24 bg-gray-50 border-y border-gray-200">
         <div className="container mx-auto px-4 md:px-6">
