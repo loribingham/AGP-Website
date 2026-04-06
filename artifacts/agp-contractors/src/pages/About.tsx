@@ -160,16 +160,19 @@ export function About() {
         </div>
       </section>
 
-      {/* Leadership Team Section */}
+      {/* Team Section */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-[#253252] mb-4">Leadership Team</h2>
+            <h2 className="text-4xl font-extrabold text-[#253252] mb-4">Meet Our Team</h2>
             <div className="w-24 h-1.5 bg-primary mx-auto rounded-full" />
           </div>
 
+          {/* Leadership sub-label */}
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Leadership</p>
+
           {/* Top leadership row */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-14">
             <TeamCard
               initials="MC"
               name="Mike Cloys"
@@ -192,6 +195,9 @@ export function About() {
               bio="A U.S. Army Staff Sergeant veteran with 10+ years in construction, Nick leads day-to-day operations with a people-first approach and a sharp eye for quality. He is known for clear communication, strong personnel management, and ensuring every customer receives exceptional care."
             />
           </div>
+
+          {/* Our Experts sub-label */}
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Our Experts</p>
 
           {/* Rest of team */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
