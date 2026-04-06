@@ -51,36 +51,6 @@ export function About() {
         </div>
       </section>
 
-      {/* ConstructSmart Section */}
-      <section className="py-20 bg-[#354878]">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-            <div>
-              <p className="text-primary font-bold text-xs uppercase tracking-widest mb-4">Our Process</p>
-              <h2 className="text-4xl font-extrabold text-white mb-6">The ConstructSmart™ Lean System</h2>
-              <div className="w-16 h-1.5 bg-primary mb-8 rounded-full" />
-              <p className="text-gray-300 text-lg leading-relaxed">
-                ConstructSmart™ is our proprietary lean operating system — a set of standardized workflows, communication protocols, and quality checkpoints built specifically for exterior trade work at scale. Every crew, every project, every phase follows the same proven process.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              {[
-                { label: "Pre-Construction Planning", desc: "Detailed scope review, material staging, and schedule alignment before crews ever set foot on site." },
-                { label: "Scheduled Communication", desc: "Automated touchpoints keep superintendents informed at every milestone — no chasing, no guesswork." },
-                { label: "Repeatable Workflows", desc: "Standardized installation steps reduce variability and ensure consistent quality across every home." },
-                { label: "Quality Checkpoints", desc: "Built-in inspections at each phase catch issues early, before they become costly corrections." },
-              ].map(({ label, desc }) => (
-                <div key={label} className="bg-white/5 border border-white/10 rounded-xl p-6">
-                  <div className="w-8 h-1 bg-primary rounded-full mb-4" />
-                  <h4 className="text-white font-bold mb-2">{label}</h4>
-                  <p className="text-gray-400 text-sm leading-relaxed">{desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Core Values Section (Repeated as requested) */}
       <section className="py-24 bg-gray-50 border-y border-gray-200">
         <div className="container mx-auto px-4 md:px-6">
