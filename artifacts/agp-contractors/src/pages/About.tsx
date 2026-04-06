@@ -227,7 +227,7 @@ export function About() {
               initials="BE"
               name="Ben Earle"
               title="Business Development Strategist"
-              photo="/images/team-ben-earle.jpg"
+              photo="/images/team-ben-earle.jpg?v=3"
               bio="Bio coming soon."
             />
           </div>
