@@ -222,6 +222,14 @@ export function About() {
               photo="/images/team-bea-rivera.jpg"
               bio="Bea specializes in customer service and high-quality support with multiple years of experience as a Customer Service Representative. As an Assistant Estimator, she takes pride in supporting the team, ensuring accuracy in her work, and helping create a smooth and efficient experience for clients. She is known for being reliable, detail-oriented, and maintaining a positive attitude — always focused on clear communication and a great client experience."
             />
+            <TeamCard
+              square
+              initials="BE"
+              name="Ben Earle"
+              title="Business Development Strategist"
+              photo="/images/team-ben-earle.jpg"
+              bio="Bio coming soon."
+            />
           </div>
         </div>
       </section>
