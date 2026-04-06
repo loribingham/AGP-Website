@@ -123,7 +123,6 @@ export function Portfolio() {
     { id: 9,  category: "siding",  src: "/images/portfolio-siding-8.jpg",       alt: "Brick exterior with mixed siding — corner elevation",          orientation: "portrait"  },
     { id: 10, category: "siding",  src: "/images/portfolio-siding-9.jpg",       alt: "White lap siding with brick — rear elevation",                 orientation: "portrait"  },
     { id: 11, category: "siding",  src: "/images/portfolio-siding-hardie.jpg",  alt: "Custom home — white Hardie lap siding with board & batten gables and stone base", orientation: "portrait"  },
-    { id: 12, category: "gutters", src: "/images/portfolio-gutters-1.jpg",      alt: "Luxury craftsman home with custom copper half-round gutters and downspouts",       orientation: "landscape" },
   ];
 
   const filtered = projects.filter((p) => activeCategory === "all" || p.category === activeCategory);
