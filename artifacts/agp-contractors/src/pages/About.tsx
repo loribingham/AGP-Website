@@ -169,7 +169,7 @@ export function About() {
           </div>
 
           {/* Leadership sub-label */}
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Leadership</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-primary mb-6">Leadership</p>
 
           {/* Top leadership row */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-14">
@@ -197,7 +197,7 @@ export function About() {
           </div>
 
           {/* Our Experts sub-label */}
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Our Experts</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-primary mb-6">Our Experts</p>
 
           {/* Rest of team */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
