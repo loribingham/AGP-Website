@@ -181,8 +181,8 @@ export function About() {
           {/* Our Experts sub-label */}
           <p className="text-sm font-bold uppercase tracking-widest text-primary mb-6">Our Experts</p>
 
-          {/* Rest of team */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          {/* Rest of team - first 4 */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <TeamCard
               square
               initials="CW"
@@ -214,6 +214,10 @@ export function About() {
               photo="/images/team-cristina-sobrenilla.jpg?v=2"
               bio="Cristina supports marketing, lead generation, customer service, and automation-driven workflows with 6+ years of experience. She is known for being resourceful, detail-oriented, and proactive — ensuring every customer interaction reflects AGP's commitment to reliability and satisfaction."
             />
+          </div>
+
+          {/* Last 2 - centered under the 4 above */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:max-w-[calc(50%-1rem)] mx-auto">
             <TeamCard
               square
               initials="BR"
