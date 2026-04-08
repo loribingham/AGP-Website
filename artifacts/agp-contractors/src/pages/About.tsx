@@ -6,7 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 export function About() {
   useMeta({
     title: "About AGP Contractors | Exterior Trade Partner for Home Builders",
-    description: "Founded to solve the biggest pain points in builder-trade relationships, AGP Contractors delivers comprehensive exterior packages — roofing, siding, decks, gutters & windows — for production and custom home builders in Upstate SC and Western NC.",
+    description: "Founded to solve the biggest pain points in builder-trade relationships, AGP Contractors delivers comprehensive exterior packages — roofing, siding, decks, screened porches, gutters, windows & privacy fences — for production and custom home builders in Upstate SC and Western NC.",
     canonical: "/about",
   });
 
@@ -39,7 +39,7 @@ export function About() {
               Founded on the belief that builder-trade relationships should be partnerships, not just transactions, we built our company to solve the biggest headaches in residential construction: communication gaps, scheduling delays, and inconsistent quality across multiple trades.
             </p>
             <p className="mb-6">
-              By offering comprehensive exterior packages—roofing, siding, decking, gutters, and windows—we give our builder partners what we call the <strong className="text-[#253252]">One Partner Advantage™</strong>: a single, accountable point of contact for the entire exterior envelope, under one contract.
+              By offering comprehensive exterior packages—roofing, siding, decking, gutters, windows, screened porches, and privacy fences—we give our builder partners what we call the <strong className="text-[#253252]">One Partner Advantage™</strong>: a single, accountable point of contact for the entire exterior envelope, under one contract.
             </p>
             <p className="mb-6">
               This streamlined approach saves superintendents hours of coordination time, eliminates phase-to-phase gaps, and ensures a consistently high standard of craftsmanship on every home—from first nail to final walkthrough.

@@ -8,7 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { CheckCircle2, Loader2 } from "lucide-react";
 import { useBidModal } from "@/contexts/BidModalContext";
 
-const SERVICES = ["Siding", "Roofing", "Gutters", "Windows", "Decks & Porches"];
+const SERVICES = ["Siding", "Roofing", "Gutters", "Windows", "Decks & Porches", "Screened Porches", "Privacy Fences"];
 
 const UNIT_OPTIONS = [
   { value: "1-5", label: "1–5 homes" },
