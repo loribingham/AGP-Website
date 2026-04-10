@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
-          <div>
+          <div className="flex flex-col items-center">
             <Link href="/" className="inline-flex mb-6" data-testid="link-home-footer">
               <img
                 src="/images/agp-logo-transparent.png"
@@ -21,7 +21,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="AGP Contractors LLC BBB Business Review"
-              className="inline-block mt-5 opacity-90 hover:opacity-100 transition-opacity"
+              className="opacity-90 hover:opacity-100 transition-opacity"
             >
               <img
                 src="/images/bbb-badge.webp"
