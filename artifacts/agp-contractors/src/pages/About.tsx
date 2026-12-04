@@ -216,8 +216,8 @@ export function About() {
             />
           </div>
 
-          {/* Last 2 - centered under the 4 above */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:max-w-[calc(50%-1rem)] mx-auto">
+          {/* Last 3 - centered under the 4 above */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:max-w-[calc(75%-0.5rem)] mx-auto">
             <TeamCard
               square
               initials="BR"
@@ -233,6 +233,14 @@ export function About() {
               title="Business Development Strategist"
               photo="/images/team-ben-earle.jpg?v=3"
               bio="Bio coming soon."
+            />
+            <TeamCard
+              square
+              initials="CW"
+              name="Charlie Wohlleb"
+              title="Project Manager"
+              photo="/images/team-charlie-wohlleb.jpg"
+              bio="With 4 years of construction experience, Charlie specializes in all aspects of the building process, managing many types of residential homes from conception to completion. He is known for his attention to detail, strong work ethic, and integrity — taking pride in quality work and staying on schedule. When he is not working, he enjoys spending time with his son and coaching sports."
             />
           </div>
         </div>
